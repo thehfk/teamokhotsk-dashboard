@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T08:01:25.901942+00:00",
+  "updatedAt": "2026-12-13T23:56:56.255041+00:00",
   "market": {
     "cards": [
       {
@@ -29,8 +29,8 @@
       },
       {
         "name": "원달러환율",
-        "value": 1323.7,
-        "change": -0.17
+        "value": 1325.17,
+        "change": -0.06
       },
       {
         "name": "KOSPI",
@@ -674,7 +674,7 @@
               1317.26,
               1317.1,
               1325.91,
-              1323.7
+              1325.17
             ]
           }
         ]
@@ -894,18 +894,25 @@
   "news": {
     "AVGO": [
       {
-        "type": "neutral",
-        "title": "Broadcom earnings: is AVGO stock undervalued?",
-        "publisher": "Invezz",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZm1zckx3VXB0QTdRVFpJSlR3OXJKeXZxTjNLZHlEdFN5Y2NwQUxfOWhaaGVJemZnT2VYTFplVzhPel96aXJnZVFJVHdFVk0tZE1pSS1QOEFBb3dWMFFsUWJjWUxuUWlhUE5EWEdSQjlFaG5UQ3RUcnhRZWFPLVZCSjZfb09fWmVGbUJ2SVJmRE5SX2RQNS1mcVVOWFQ?oc=5",
-        "date": "12/10 13:43"
+        "type": "negative",
+        "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc215dW5NMGVqOGJGSTlDYnFCSXdlbUNoWW9kUmJSMW10ellqMGxuSEpQUzdraWVWVTIyc1duVjJKOEgyUkZCWFBJUFFtdVZlSnVCc0g0dUI2WExUa18yTF9SYmY1TE9BTndzUjVhZWwwQ29KejhTNlp5eGJyMWpSbXNTNzNaa2Z4cE1JSUFkNGlRZG9N?oc=5",
+        "date": "12/13 17:30"
       },
       {
         "type": "positive",
-        "title": "Broadcom (AVGO) Shares Soar. Investors Cheer Over 3 Reasons",
+        "title": "No Nvidia Chip Renter Should “Trade at Valuations Higher Than Nvidia,” Says Jim Chanos. A Warning for AMD and Broadcom",
+        "publisher": "TIKR.com",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT09XZjZDTUZjU2hreGstWUI3bER6SG9hTnFRdUFOMmM1Qy1UWnYyQ0RiUl9FUHFiSUNtVldTWTZKNGo2VDFOWUlvM00waEtoSGMtT3dpOGFiaXRjWnlNVEFkUXRPMUtvdlFUM1RtTUVnWnFhRy1Jc3lrNjhwbHR2Y0pCMWdicE0wOHFsbWEzLV9NakJIUkxTbWJrY2FNT0Zhd25VSVhrSXFncnI5V1lSYkNmTEhjQlR2M1ZlQ0lqOWlGS05GUTlLcXM2RDY5U3M2ZUpfYThIdw?oc=5",
+        "date": "12/14 02:12"
+      },
+      {
+        "type": "positive",
+        "title": "Why Broadcom Stock Is Jumping Again",
         "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT0JyeGJXUE0xNjk4WG9MUV9rM1RlRVpMdl9kbUM4VGlFWURkWUVPUzRrX2JtLXNPLXRVWFJGUzNkSmtOaEo1Y0lYYzE1N3pvczh4bkxTQkRrRllkZlJpR1VkNl95d3N0Y1JHTFp2d0dvWGFyOEVuS2w0VzdQbDhVbEdpSmxEVVNtUXBkZHczOU5YamYzM1NZWnN4QjBzRkZBU3c?oc=5",
-        "date": "12/12 11:37"
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS3FxckVRM3J2cEhBSlh6UklXYjNXTDBQc2tpMUhnR0o4WGhKdV91T2ZpNW1iNzhhbDI2ellwS2pWNXJtT1k2UnhoZmxNalNfZzE3VXlWZERVUm1kOW9Nd3ktQk03dWtJYWNKWWR4TzNMY3h6M0NPdUxIazlidlVkUG9pU3JmdThzTEVjVnh6cUk3V1JPdlIyZlpQT0RIZw?oc=5",
+        "date": "12/12 05:20"
       },
       {
         "type": "neutral",
@@ -913,36 +920,59 @@
         "publisher": "Barchart.com",
         "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUDIwaEFYZENwcTEzMXVibWVCbktLcGJWY1RnODZyUW1KemFzekxRM2taem1ZWUlYU1U1c1dRRFNqbThuV3NkcWtUdFpnWXNTNWdMM3dGazZRb2NGRXllUVJrTEJIamlRVGN1bmV5VTMybzA3dVJWZ1NWMUc3NVpIOGlOVEdCVjRwVzN2eGRlckdaUVNFS0ZIalhkdHdBTmpTMk9pN3laNllUa0VFQll1dGtnZWJpN3pDcDVPSTM4ajFhSjFqTF8ybQ?oc=5",
         "date": "12/11 20:30"
+      }
+    ],
+    "BE": [
+      {
+        "type": "positive",
+        "title": "Bloom Energy (BE) Stock Sinks As Market Gains: Here's Why",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORnExeUllQUFKd0kzZTdOcjU3XzRhQ2pCSDZOTVA2ZG80dkxySExYTGZiaWtQSjZvRlZxZjBKQ0hveE1ob0Jnbk1qUHEtTDR4ZjVvSTRSLUNKTG9DX3NzM0xuZmk1Q1VtMkFobDhpMW4taS1rWnhkWFpSTVowbjI3VzR2anpVV0Y0UjNVZzBJMUJpY21ydHVrQTNoU3Y?oc=5",
+        "date": "12/12 07:00"
       },
       {
-        "type": "neutral",
-        "title": "Buy Broadcom and 4 Other Chip Stocks for 2027, According to Citi",
-        "publisher": "Barron's",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeE54QTR2TjdiVzFjSWplUGxpYTlBZDBPbUhrUXM3a0JGcDNPVVNESEJLZmNTbC15UFlmYnJ3MjEtbTQ3dWhMRnlPLVNscHdRelFMMGl2NEtOZ1V5cXdCNlFaUVdqNGIwZkxsMF85bjdGMDNCVDF3bVNvSXRHYnJSS0JvZEtrZElBRWVvWA?oc=5",
-        "date": "12/10 22:57"
+        "type": "negative",
+        "title": "Bloom Energy Stock Has Fallen About 23% in 6 Trading Days. Here's Why I'm Not Buying.",
+        "publisher": "The Globe and Mail",
+        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbFowZWxsN1dLQkxyNzdORk9wcWFWdmRsQXJsZXE5YUt1OUc3cS04aDdEOGVWMHlIUlRpQWZsTDlGMXVPMmhMMmd5U0FwVVdNaU93X1h4YnRBR1lTbG03ZWt4V3VWQS10YXVZeGlpZ0JCUEtNWjFkeFpWc1hmV0pQeEowVENORVA1OHh4VlhYTnp0aDh5dXRWTnVFRENzQ0lpV2NKQ1JyTXl6MDVia1hoQkJBbmNkcWpVd0h2bkFOMjNkczI1aHp2WWFtaEZoSlUzV3B5YWw0WllXRXZyMjdvMlpMNFgtRHZQcnU3ZGhvMXZYTURpZGdaLWI0MA?oc=5",
+        "date": "12/13 08:07"
+      },
+      {
+        "type": "negative",
+        "title": "Why Is Bloom Energy Stock Falling on Thursday?",
+        "publisher": "Benzinga",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVkQtUzRuZlNpcHlLVjRfMHRUSWdYcjhjdjE0U29Jbmd5OHhpQXBwT01nQVQ1SGxIWEViTndZWmVyWVdhaTJQNzh1Rjh2UWlQbHFaSW9nWnBYVEYwNXk5WTVKMzFaLTc0XzJEUnhpOHRaNGhyQVk3WFVDZnIxbk1YNHZXZHJNZXo2Q0VuUkcwX2NfVHBNYUUtbUZqc28xLW40WTJONGZOUFo0S3Z3?oc=5",
+        "date": "12/11 02:53"
+      },
+      {
+        "type": "negative",
+        "title": "Bloom Energy (BE) Stock Could Be Reasonable Given Its Cash Flow Outlook",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMU1FSlpQdHlXc3dqNjdNV0VjbEFPYWtaLWNaeGZFY24yY1FyRGlDNGc3bzlCUnZzWFBfclBZU0JjRnI2eWt1YlJ6eUgzNmhITHFlejhoTjRvSl9McE12bElNZlUwaVg1Q0kxX1NLRTVmUXB2VFI2Xy1ud0JmRzFRcFQwOG1ORFBUaWhJWkkwWndkWmZKWWpLOENETTEzOUtGd3c?oc=5",
+        "date": "12/10 02:14"
       }
     ],
     "GOOGL": [
       {
         "type": "neutral",
-        "title": "Dan Ives Says Bears ‘Will Rule’ In Nvidia-Led ‘Category 5 Hurricane’ Of AI Trade, Flags MSFT, AMZN, META, GOOGL Stock As Winners",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb3NldW0wcFZGSG9jY05VeFJOVm9SMG9CcVFkYlJ3LTV4cW43Wk9QdklidEhfajVOV2VZcnNvbjllRkFGaFQwcWdEOVFzZ0g3SGJ3SGhaQm9PSF9aVlNqRjlYMjFBWkREM25VdFBCTlFzTFRXNUJ1VEpLQWJGVXhRbTJTcjVQQlVYdkloVHlRSTZTZw?oc=5",
-        "date": "12/11 22:54"
+        "title": "2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027",
+        "publisher": "The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV0p6SU0wZ2lMdHlJMHVnMS1MX2dVaWkxeldDbDZSU3YyWjd2cXExeV9Qc2ljcHFtQUM5LTYwd0EydloyYVBmTlJ1NG1MZDBmV1d5ZkxkaGVQRmhqSVN4Z3Z3Y0Y4Vi1nZXlLb3NDVGR2ZExCZEhjand2SmxrSE1mbzYtbmg1RXlEb0JmdjJqMk15c0NUZ0FLdDNVNWk?oc=5",
+        "date": "12/12 19:45"
       },
       {
         "type": "negative",
         "title": "Why Alphabet Stock Dropped on Friday",
-        "publisher": "The Motley Fool",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWW5VYTVWUFlvQzBKNTBfRVBPSXlIVDJ2d0tGRGlmbmdUaEF4cXcxdTBtMm80MzZESzBPVTV3cjBReHZ1d0pOWGs1eWgzUkFOYmlmWEdybDNOaEN0RU02WnlOQ3ppU043VlJtR1VYb3d0dzN4NWJsZm9Xc3ZKSDMwaWFCOXVxdw?oc=5",
-        "date": "12/12 02:39"
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOERwLTJLczIteXNVVUo2b2tZN2t4bHYycWVCNFpxUE1zTE95ZUxzSU1ROXh5eDhXRk1NRnpPRzROeThBVjhyZHMxOUEtdFR3RG1WUnVWei1TQ3NkOWtBeEVMeGoxWUxwem5OZmM3QkM5N2pRakU2djdnNVBXejFSdm14Z2QxUnNpM2dRdUl3aFhXeDA3ZEZHRlVkNy1XVHM?oc=5",
+        "date": "12/12 02:59"
       },
       {
-        "type": "negative",
-        "title": "GOOG Stock $264.80: Lowest Close Since November 20",
-        "publisher": "FinanceFeeds",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOFhpT2RGcFBBbF93dThaUXRzZ2lwazh1MXltWmxaUVByWXJPU2xDT1U2dmI1SkdnVHpId1ZjQ0VialZTSWk4YmNoUTNuTWNTRXBGTG5sMjNPMTY0MnJZSXpNSTRPQU52TGJVODM4eHktWFd2aVBCZ2ZCaHRFLTgwXzN6UUhLdFRUSG5MSkpNbzF1WHRwTmdtMzZnVHFnMW1QSHRVZzF3aXc?oc=5",
-        "date": "12/13 15:50"
+        "type": "neutral",
+        "title": "Dan Ives Says Bears ‘Will Rule’ In Nvidia-Led ‘Category 5 Hurricane’ Of AI Trade, Flags MSFT, AMZN, META, GOOGL Stock As Winners",
+        "publisher": "TradingView",
+        "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOUVhuWVRGTmEwZEdtNEVMUTYtQVF6dExSSFFFSUlndDJYNmwwQ1hLMF9MQWtES0lNNHdVeWxhZDdaMnN2M0w2ZUlKdUtkY0o4a2ZYbm1tLTVSbEJ6Qzk0LUljdUxOWENEcXY1bGFuQjRqd002bWlCcXlIRmlFZjdReTlOdmxHbGZPVHZjVEFGYUxGWm1jcm5UUGRKclFqX2plczdhbjhNX2hCb0RLWE1FLTRKbUZWZi1QTmFfTmwwTGtBNlNmeE52dC1oaTNxekVOc2p2ZkhrTi1QNUpjbnFCWmdZbzFpMkVocnpLTzVSM2QtRFdZaUhJTFowX1h5UjRZOHJWOUcwN0JTdkU1UHc?oc=5",
+        "date": "12/11 22:54"
       },
       {
         "type": "neutral",
@@ -954,11 +984,11 @@
     ],
     "QCOM": [
       {
-        "type": "neutral",
-        "title": "Does Qualcomm Stock Have A Future?",
+        "type": "negative",
+        "title": "Why Did Qualcomm Stock Fall?",
         "publisher": "Trefis",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWklaZ0Rkb01WRHduejBmZmRUZFV6Y3c1OU5tbVhOMmZqeTF0RktXejByLWJ0UkE2R0lqRnRiaXl6WU1oSFVjVmpzZGJJTGc4UXo1Q3BVLUJCN1BGblFiTUU3MHlORjhtc2ZrZ3JsUHExTzFYYUtUMzAyN0xrdlhpMjY4dFFZcE1uYmVzSnpvVm5rSHYya054S2RR?oc=5",
-        "date": "11/27 17:00"
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ1NfQUJuVzFHeWRSWkQ4UDNQcEl0Yk9manRac1dGUnZoYWdnc1ZvaWpYOHFDdm5KUmZaUlpwSWhFSXRxWWtGM3dnVVZPMUlUTUNvbWZNNXdLR3l1dXN3OVRIal83MFlsRlNBUFYzWmkzajJ2d1FjeTFQRWYwSzF0dFFZSTBSRTAtbGh5UEIwdzhmUQ?oc=5",
+        "date": "12/11 22:15"
       },
       {
         "type": "positive",
@@ -975,11 +1005,11 @@
         "date": "11/28 17:00"
       },
       {
-        "type": "negative",
-        "title": "Qualcomm Stock Is Falling Monday: What's Going On?",
-        "publisher": "Benzinga",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQUtVT2FyTmNHT3Jja0tuUUpORmFPUGE3Sms3Q3dsRTZXaGZRQUdwNFBQYVJlQl8tR2hYeEFZUXlqdHBRbG1lMGk1bmdGTUE1NERBX20xaWYyR2w1d0tzN3AwNF9IckV0Ym5nMWlsX0tPUHFuWXlvYzNIWTlKMXB1amUtU2prMXlQM3pjMnVGeEM1VHlFNi1wWTlLOGhDQmdhQUE?oc=5",
-        "date": "12/07 23:12"
+        "type": "neutral",
+        "title": "Qualcomm Paid $3.1B for Atheros; in QCOM Stock, $8.37B Now",
+        "publisher": "FourWeekMBA",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ3QxeWxERkpZTzlLSDhHb01lUGNJZnVTVE1nWWdScUdzVXRaVjBWaE53MXc4WUlOajRuNWh2bFZtSGxDVjJSOEN4a3ZqUjNfX1I5bkI3TUwzUEJ1cnQ0UFFGQVBLcVI5cFlMRnZ6bGJIT3R0Mzc1b0ZDak1zU0JfcFE0ZWhDbjBVMmc?oc=5",
+        "date": "12/11 18:30"
       }
     ],
     "VRT": [
@@ -1005,11 +1035,11 @@
         "date": "12/10 02:46"
       },
       {
-        "type": "neutral",
-        "title": "Can Vertiv Stock Double From Here?",
+        "type": "negative",
+        "title": "How Low Could Vertiv Stock Go If Markets Turn?",
         "publisher": "Trefis",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcVJzYVhqcDVvN2JHaHc2QjVrclhYTHFhcUFhTVFoanJ2OUtieGxWQmo0dzZVVzlzZmdITEo5Y2FMa3BqTjBhSEczZjQycjNrQnRyd0F0RTlBT2UydE9ZeUMyODg4eWhreHRNR1o1TlVxbFpPQlRyVUpaTXdtaEhXMlZGUEstSHctZ1BUa3BRaVVxQ2EwcmdkQw?oc=5",
-        "date": "12/09 02:25"
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeHVHZ25uYUYtUDdfSm5EejdsdkVYOW9zNnBHX0xjYlNITFQwVEw3RkJiU1VhRmhITDJLNTQ4OXkzcW1PekZENkFDamp2M2NMV1FGWl9HTG0wcTJva0dUalBvUDR1emdKRnBicW5INzNKeTZGenR0VVYwMmRmVVB4LWM5NTFoREF3d0dkRGRmT3RkVDRVdmVBYWR1bjJ3S1RTd0lNS1pwV3M?oc=5",
+        "date": "11/30 17:00"
       }
     ]
   }
