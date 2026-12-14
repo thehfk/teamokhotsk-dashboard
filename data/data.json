@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T23:56:56.255041+00:00",
+  "updatedAt": "2026-12-14T12:01:46.888433+00:00",
   "market": {
     "cards": [
       {
@@ -20,7 +20,7 @@
       {
         "name": "공포지수 VIX",
         "value": 23.25,
-        "change": -11.36
+        "change": 0.0
       },
       {
         "name": "미국10년금리",
@@ -29,18 +29,18 @@
       },
       {
         "name": "원달러환율",
-        "value": 1325.17,
-        "change": -0.06
+        "value": 1326.48,
+        "change": 0.04
       },
       {
         "name": "KOSPI",
-        "value": 5064.32,
-        "change": -5.36
+        "value": 5131.24,
+        "change": 1.32
       },
       {
         "name": "KOSDAQ",
-        "value": 707.88,
-        "change": -3.53
+        "value": 734.17,
+        "change": 3.71
       }
     ],
     "groups": [
@@ -325,7 +325,6 @@
       {
         "name": "공포지수 VIX",
         "labels": [
-          "09/11",
           "09/14",
           "09/15",
           "09/16",
@@ -390,13 +389,13 @@
           "12/08",
           "12/09",
           "12/10",
-          "12/11"
+          "12/11",
+          "12/14"
         ],
         "series": [
           {
             "name": "공포지수 VIX",
             "data": [
-              15.84,
               17.1,
               17.2,
               17.71,
@@ -461,6 +460,7 @@
               21.83,
               20.73,
               26.23,
+              23.25,
               23.25
             ]
           }
@@ -674,7 +674,7 @@
               1317.26,
               1317.1,
               1325.91,
-              1325.17
+              1326.48
             ]
           }
         ]
@@ -682,7 +682,6 @@
       {
         "name": "한국 시장",
         "labels": [
-          "09/11",
           "09/14",
           "09/15",
           "09/16",
@@ -743,13 +742,13 @@
           "12/08",
           "12/09",
           "12/10",
-          "12/11"
+          "12/11",
+          "12/14"
         ],
         "series": [
           {
             "name": "KOSPI",
             "data": [
-              6909.91,
               6684.37,
               6627.26,
               6717.97,
@@ -810,13 +809,13 @@
               5328.41,
               5260.88,
               5351.09,
-              5064.32
+              5064.32,
+              5131.24
             ]
           },
           {
             "name": "KOSDAQ",
             "data": [
-              820.64,
               806.79,
               812.41,
               815.98,
@@ -877,7 +876,8 @@
               729.53,
               724.63,
               733.78,
-              707.88
+              707.88,
+              734.17
             ]
           }
         ]
@@ -894,11 +894,11 @@
   "news": {
     "AVGO": [
       {
-        "type": "negative",
-        "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks",
+        "type": "positive",
+        "title": "Why Broadcom Stock Is Jumping Again",
         "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc215dW5NMGVqOGJGSTlDYnFCSXdlbUNoWW9kUmJSMW10ellqMGxuSEpQUzdraWVWVTIyc1duVjJKOEgyUkZCWFBJUFFtdVZlSnVCc0g0dUI2WExUa18yTF9SYmY1TE9BTndzUjVhZWwwQ29KejhTNlp5eGJyMWpSbXNTNzNaa2Z4cE1JSUFkNGlRZG9N?oc=5",
-        "date": "12/13 17:30"
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS3FxckVRM3J2cEhBSlh6UklXYjNXTDBQc2tpMUhnR0o4WGhKdV91T2ZpNW1iNzhhbDI2ellwS2pWNXJtT1k2UnhoZmxNalNfZzE3VXlWZERVUm1kOW9Nd3ktQk03dWtJYWNKWWR4TzNMY3h6M0NPdUxIazlidlVkUG9pU3JmdThzTEVjVnh6cUk3V1JPdlIyZlpQT0RIZw?oc=5",
+        "date": "12/12 05:20"
       },
       {
         "type": "positive",
@@ -908,11 +908,11 @@
         "date": "12/14 02:12"
       },
       {
-        "type": "positive",
-        "title": "Why Broadcom Stock Is Jumping Again",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS3FxckVRM3J2cEhBSlh6UklXYjNXTDBQc2tpMUhnR0o4WGhKdV91T2ZpNW1iNzhhbDI2ellwS2pWNXJtT1k2UnhoZmxNalNfZzE3VXlWZERVUm1kOW9Nd3ktQk03dWtJYWNKWWR4TzNMY3h6M0NPdUxIazlidlVkUG9pU3JmdThzTEVjVnh6cUk3V1JPdlIyZlpQT0RIZw?oc=5",
-        "date": "12/12 05:20"
+        "type": "neutral",
+        "title": "Broadcom Is The Classic Anti-Nvidia Trade (NASDAQ:AVGO)",
+        "publisher": "Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ01hWkJQencyVnZSQ2Z1R1M0NVp5aFBjclZRc1V4Nzk0dEU0WERjOVVqZ2JkR1RKV0ZDU0ZtVkM0S0djaVZuUE9qd3dMTFBfNV9PMENOS0pTbDA3cHF6bXZJRHUwSG1ZQzJtcmFzaDBjQlFfOXJEVDhEaGk2UDdCSQ?oc=5",
+        "date": "12/14 01:30"
       },
       {
         "type": "neutral",
@@ -923,6 +923,13 @@
       }
     ],
     "BE": [
+      {
+        "type": "negative",
+        "title": "Should You Buy BE Stock After Its Drop?",
+        "publisher": "Trefis",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWWhhZk9VUHpDQTdjaTJmV19zUllYS0xYN3VWd0t1NTJZS3o3TmxMU0N3aUg3UHRlZ2Q4ZGdzMUJIUVlRWVRJWTEtYXZvNEd2TXhfYko1cjRrWG82TkxlMm9Fc3dHMkJPamJFUXhkN0ZUWHhkbmNSTWY1NUJOMGhjMHFUNTdzQ0wzNS00SjI2a1hvTGkxWVJpVjdDdFBlZw?oc=5",
+        "date": "12/14 17:35"
+      },
       {
         "type": "positive",
         "title": "Bloom Energy (BE) Stock Sinks As Market Gains: Here's Why",
@@ -943,13 +950,6 @@
         "publisher": "Benzinga",
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVkQtUzRuZlNpcHlLVjRfMHRUSWdYcjhjdjE0U29Jbmd5OHhpQXBwT01nQVQ1SGxIWEViTndZWmVyWVdhaTJQNzh1Rjh2UWlQbHFaSW9nWnBYVEYwNXk5WTVKMzFaLTc0XzJEUnhpOHRaNGhyQVk3WFVDZnIxbk1YNHZXZHJNZXo2Q0VuUkcwX2NfVHBNYUUtbUZqc28xLW40WTJONGZOUFo0S3Z3?oc=5",
         "date": "12/11 02:53"
-      },
-      {
-        "type": "negative",
-        "title": "Bloom Energy (BE) Stock Could Be Reasonable Given Its Cash Flow Outlook",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMU1FSlpQdHlXc3dqNjdNV0VjbEFPYWtaLWNaeGZFY24yY1FyRGlDNGc3bzlCUnZzWFBfclBZU0JjRnI2eWt1YlJ6eUgzNmhITHFlejhoTjRvSl9McE12bElNZlUwaVg1Q0kxX1NLRTVmUXB2VFI2Xy1ud0JmRzFRcFQwOG1ORFBUaWhJWkkwWndkWmZKWWpLOENETTEzOUtGd3c?oc=5",
-        "date": "12/10 02:14"
       }
     ],
     "GOOGL": [
@@ -1015,31 +1015,31 @@
     "VRT": [
       {
         "type": "neutral",
+        "title": "Vertiv (VRT) Raised Its Dividend By 60%. Here's What a $10,000 Investment Now Earns Annually.",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTnZhdmlTczBfZnlkOEhRSG1ONTFSMTkwNFZjUUFrdFVaZDlKMUQ5eEtnT3FRSWdrckRlUHRvXzB3ekd0OGpIanIyTDhCNURNUWhmWmJxU19aTzROZXJDbVdFWUJTLUwyRFRUVkFGemItbURraUVuNDJEOFNEcHkyQi0yM2ZPUDVPQUhoN3RRemZmelltMXI2cGVR?oc=5",
+        "date": "12/14 15:29"
+      },
+      {
+        "type": "neutral",
+        "title": "What’s Going To Happen With Vertiv Stock Next?",
+        "publisher": "Trefis",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR2JaZndZcHNKUzQzNndMNF90dXhZM2R1X19saElFNXFUUkQ0bWJaMGZUekhja2RMUmdfV3RTT1ZjMTV4UWlBSF9OSDdrZzk4OGtmUE85MGR0NExOQWs2UUJUMnBuNkozTUpPM3Ywa0VJc3ppOC1fb1lvalVvTXJnd2stRWVtNGFIbE12X0k5NTVGSDFWcGZoUlRxTXEwOHVqQ1NXTUFfSUc?oc=5",
+        "date": "12/14 15:40"
+      },
+      {
+        "type": "neutral",
+        "title": "Vertiv (VRT) Raised Its Dividend By 60%. Here's What a $10,000 Investment Now Earns Annually.",
+        "publisher": "The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNODE3dDZEeUNQX0JxUzN3OXJVajl4MURmUzF0MXB5S01nX2dONUJUN2hOWXRPSWY1UjRNbV9pVDdWbnN6SkpmTnFSLWF0dF82OGgxVTRNOTVreF8yOHNFcFBMVWNOOVY0MzNRcU42UC1jYWg2ZGxGUDJrN0t2WnpQSWZTS01QY0dlWWFtQzlWZ1EtMEJjMlh3dDhXSVBHQ2lkOXpKNWFEcjRXb3NJanB5WW9fN3dGdjRZbkZQbjhMdlJZblU4ZHo5bXNGTHV3Zw?oc=5",
+        "date": "12/14 15:09"
+      },
+      {
+        "type": "neutral",
         "title": "Vertiv (VRT) Stock Still Looks Undervalued After A Very Large Run",
         "publisher": "Yahoo Finance",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObzF6Um41aEphRkp3X1NvZmR0bm42Q2F2N3BZQ1lNaHBmR0R2c2pIUzZ6Wk9nV3lLT3ZoNDVNdGtmNlB2dTc3ODhON0t5MW0yUTJfS3NadXhELWxfVm9KUXJTYk53TmFQa282TE8zQU9hQ0tXQmpLa3h6OVd4M0s3ZVdPdDQ0b3V2dXp6ejM5YzBwZHMtRUM5aA?oc=5",
         "date": "12/08 01:08"
-      },
-      {
-        "type": "neutral",
-        "title": "Where Will Vertiv Stock Be in 5 Years?",
-        "publisher": "The Motley Fool",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMExnMzAwbGR3VHl1X1pZN2w4cUJFSnkzVEducWlXbVd1ZG16dmNEOFJHZ0lhTm9SVjRfUXdrVll1VEREb25EaE9Cb09odVJxdGVHZUlDUjl2aU5IY3lHU1czamxGTDhtZGRtYTctSmlDRlNiazdLTUZTRFBzMWlUZ09BR290cTA?oc=5",
-        "date": "11/30 17:00"
-      },
-      {
-        "type": "neutral",
-        "title": "VRT 261211 215.00C (VRT261211C215000) Stock Options Chain | Quotes & News",
-        "publisher": "Moomoo",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3Qm42bnY1S2h4QmJ3TzZnYm04V2otR1RQU1BuRnNTVzFoVVFBekY3TFVJTzBZVVZ5eEhYUmQyUE0yVExNZlpFTTM4Wk9pMzJCajFtcnljYW53WHpZQzVz?oc=5",
-        "date": "12/10 02:46"
-      },
-      {
-        "type": "negative",
-        "title": "How Low Could Vertiv Stock Go If Markets Turn?",
-        "publisher": "Trefis",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeHVHZ25uYUYtUDdfSm5EejdsdkVYOW9zNnBHX0xjYlNITFQwVEw3RkJiU1VhRmhITDJLNTQ4OXkzcW1PekZENkFDamp2M2NMV1FGWl9HTG0wcTJva0dUalBvUDR1emdKRnBicW5INzNKeTZGenR0VVYwMmRmVVB4LWM5NTFoREF3d0dkRGRmT3RkVDRVdmVBYWR1bjJ3S1RTd0lNS1pwV3M?oc=5",
-        "date": "11/30 17:00"
       }
     ]
   }
