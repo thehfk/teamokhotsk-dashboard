@@ -19,7 +19,9 @@
 // ============================================================
 
 const SEASON_CONFIG = {
-  '26봄': { totalRounds: 4 }
+  '26봄':   { totalRounds: 4 },
+  '26여름': { totalRounds: 4 },
+  '26겨울': { totalRounds: 4 }
 };
 const DEFAULT_SEASON    = '26봄';
 const DEFAULT_TOTAL_ROUNDS = 4;
@@ -172,8 +174,8 @@ function buildData(sheet) {
     if (qty > 0) memberMap[memberName].holdings.push({ season: seasonId, ticker, round: roundId, quantity: qty, buyPrice });
   }
 
-  // 시즌 배열 구성
-  const sortedSeasonIds = Object.keys(seasonMap).sort();
+  // 시즌 배열 구성 (연도 → 계절 순서: 봄 < 여름 < 가을 < 겨울)
+  const sortedSeasonIds = Object.keys(seasonMap).sort(compareSeasonIds);
   const seasons = sortedSeasonIds.map((seasonId, sIdx) => {
     const seasonStatus = sIdx === sortedSeasonIds.length - 1 ? 'current' : 'done';
     const rm = seasonMap[seasonId].roundMap;
@@ -215,6 +217,22 @@ function buildData(sheet) {
 }
 
 // ── 유틸 ────────────────────────────────────────────────────
+const SEASON_ORDER = { '봄': 0, '여름': 1, '가을': 2, '겨울': 3 };
+
+function parseSeasonId(id) {
+  // "26봄" → { year: 26, idx: 0 },  "25겨울" → { year: 25, idx: 3 }
+  const m = String(id).match(/^(\d+)(봄|여름|가을|겨울)$/);
+  if (!m) return { year: 9999, idx: 9, raw: id };
+  return { year: parseInt(m[1], 10), idx: SEASON_ORDER[m[2]], raw: id };
+}
+
+function compareSeasonIds(a, b) {
+  const pa = parseSeasonId(a), pb = parseSeasonId(b);
+  if (pa.year !== pb.year) return pa.year - pb.year;
+  if (pa.idx  !== pb.idx)  return pa.idx  - pb.idx;
+  return pa.raw.localeCompare(pb.raw);
+}
+
 function parseTicker(raw) {
   // "NYSE:pl" → "PL",  "NASDAQ:NVDA" → "NVDA",  "GOOGL" → "GOOGL"
   const parts = String(raw).split(':');
