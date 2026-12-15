@@ -452,6 +452,13 @@ function priceOf(s) {
   return viewMode === 'live' ? (s.livePrice || s.currentPrice) : s.currentPrice;
 }
 
+// 수량 포맷: 정수는 그대로, 소수는 3자리까지(뒤 0 제거). 1 → "1", 0.5 → "0.5", 0.12345 → "0.123"
+function fmtQty(q) {
+  const n = Number(q) || 0;
+  if (Number.isInteger(n)) return String(n);
+  return parseFloat(n.toFixed(3)).toString();
+}
+
 function globalStockMap() {
   const m = {};
   DATA.seasons.forEach(sn => {
@@ -634,7 +641,7 @@ function renderStocks() {
         <div class="metrics-row">
           <div class="metric-box"><div class="metric-label">매수가</div><div class="metric-value">$${s.buyPrice.toFixed(2)}</div></div>
           <div class="metric-box"><div class="metric-label">${priceLabel}</div><div class="metric-value" style="color:${clr(chg)}">$${shownPrice.toFixed(2)}</div></div>
-          <div class="metric-box"><div class="metric-label">팀 보유</div><div class="metric-value">${totalShares}주</div></div>
+          <div class="metric-box"><div class="metric-label">팀 보유</div><div class="metric-value">${fmtQty(totalShares)}주</div></div>
         </div>
         ${isExited ? '' : `${rsiHtml(s.rsi)}
         ${newsArticlesHtml(s.news) ? `<div class="news-section">
@@ -1083,7 +1090,7 @@ function renderRoundMembers() {
       const cost = h.quantity * h.buyPrice;
       const val  = h.quantity * priceOf(s);
       totalCost += cost; totalVal += val;
-      return `<td class="right" style="border-left:1px solid var(--border)">${h.quantity}주</td>
+      return `<td class="right" style="border-left:1px solid var(--border)">${fmtQty(h.quantity)}주</td>
               <td class="right" style="color:var(--text2)">$${h.buyPrice.toFixed(2)}</td>`;
     }).join('');
     const totalPnl = totalVal - totalCost;
@@ -1120,7 +1127,7 @@ function renderRoundMembers() {
     const holdings = tickers.map(ticker => {
       const h = m.holdings.find(h => h.ticker === ticker && h.round === curRound && h.season === curSeason);
       if (!h) return '';
-      return `<div class="m-row"><span class="m-row-label">${ticker}</span><span>${h.quantity}주 @ $${h.buyPrice.toFixed(2)}</span></div>`;
+      return `<div class="m-row"><span class="m-row-label">${ticker}</span><span>${fmtQty(h.quantity)}주 @ $${h.buyPrice.toFixed(2)}</span></div>`;
     }).join('');
     if (p === null) return `<div class="m-card">
       <div class="m-card-header">
@@ -1196,7 +1203,7 @@ function openModal(name) {
     const c = h.quantity * h.buyPrice, v = h.quantity * priceOf(s), p = (v-c)/c*100;
     return `<tr>
       <td><span class="tag ty">${h.ticker}</span></td>
-      <td style="text-align:right">${h.quantity}주</td>
+      <td style="text-align:right">${fmtQty(h.quantity)}주</td>
       <td style="text-align:right">${usd(c)}</td>
       <td style="text-align:right">${usd(v)}</td>
       <td style="text-align:right;color:${clr(p)}">${pct(p)}</td>

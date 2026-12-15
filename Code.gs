@@ -140,7 +140,7 @@ function buildData(sheet) {
 
     const ticker   = parseTicker(tickerRaw);
     const buyPrice = parseFloat(col(r, C.avg)) || 0;
-    const qty      = parseInt(col(r, C.qty))   || 0;
+    const qty      = parseFloat(col(r, C.qty)) || 0;
     const curPrice = parseFloat(col(r, C.cur)) || 0;
 
     if (!seasonMap[seasonId]) seasonMap[seasonId] = { roundMap: {} };
