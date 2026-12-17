@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:49:40.642647+00:00",
+  "updatedAt": "2026-12-17T02:55:33.060121+00:00",
   "market": {
     "cards": [
       {
@@ -29,18 +29,18 @@
       },
       {
         "name": "원달러환율",
-        "value": 1354.67,
-        "change": 2.38
+        "value": 1347.88,
+        "change": 0.52
       },
       {
         "name": "KOSPI",
-        "value": 5010.04,
-        "change": -2.36
+        "value": 5134.49,
+        "change": 1.88
       },
       {
         "name": "KOSDAQ",
-        "value": 740.52,
-        "change": 0.86
+        "value": 739.44,
+        "change": 0.94
       }
     ],
     "groups": [
@@ -609,7 +609,6 @@
           {
             "name": "원달러환율",
             "data": [
-              1363.57,
               1376.6,
               1379.53,
               1384.86,
@@ -674,7 +673,8 @@
               1325.91,
               1323.32,
               1323.24,
-              1354.67
+              1340.89,
+              1347.88
             ]
           }
         ]
@@ -682,7 +682,6 @@
       {
         "name": "한국 시장",
         "labels": [
-          "09/16",
           "09/17",
           "09/18",
           "09/21",
@@ -742,13 +741,14 @@
           "12/10",
           "12/11",
           "12/14",
-          "12/15"
+          "12/15",
+          "12/16",
+          "12/17"
         ],
         "series": [
           {
             "name": "KOSPI",
             "data": [
-              6717.97,
               6715.41,
               6894.23,
               7007.72,
@@ -808,13 +808,14 @@
               5351.09,
               5064.32,
               5131.24,
-              5010.04
+              5010.04,
+              5039.69,
+              5134.49
             ]
           },
           {
             "name": "KOSDAQ",
             "data": [
-              815.98,
               822.18,
               827.12,
               836.27,
@@ -874,7 +875,9 @@
               733.78,
               707.88,
               734.17,
-              740.52
+              740.52,
+              732.52,
+              739.44
             ]
           }
         ]
@@ -900,11 +903,11 @@
         "date": "12/14 22:04"
       },
       {
-        "type": "neutral",
-        "title": "Several major banks just initiated coverage of Anthropic. Why they say it's a buy",
-        "publisher": "CNBC",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX29NZkRHQkhaQVRJM2RiS1htM1JidHlMX08wUXJDcE9zSmpUT0s1bWt5SjlqdGRyZnREVkFOblFyVVFKaTZFV1JZQ3ppdXdOaTQwVVNuVERhU1htRGRuTEFZRHNnMVpldVdFd0dxT0JrYmpqb0JqUFBsbHNVTWhiazlNRy1ESzVyUHc?oc=5",
-        "date": "12/14 22:04"
+        "type": "positive",
+        "title": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc201ajJHRjNXaHUzS2Q4LTJDUG5rRnhDc1IyNURReEFhbm8tTEQ2MW94OUZsT2xnbW1Ya0FtbmR3djZ5UjZpSG9idjBkRWJySFAybVpNWk9ra2JUdlVUMDRmWC1hRjA2bWlkekpZdS1MQ1o3MGlvbWhJVUxEbE0zSkdsU3BDQndGWk44ald5ZWJNWEhl?oc=5",
+        "date": "12/17 09:34"
       },
       {
         "type": "neutral",
@@ -914,28 +917,14 @@
         "date": "12/16 23:16"
       },
       {
-        "type": "positive",
-        "title": "Anthropic Stock (ANT) Rises; Piper Sandler Assigns Buy Rating, Cites “Rapid Innovation”",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaElWUlF0aXdjUFlydmc0T1JTSldSS1NmVGFUc1cwUlI5WFRqazRiaUxYNDY4U0xSNExYSVpVcUFVX0QwakdVOVczWHc0OUJoaVJqc0txelNjQ21RdEpwbzllX3QwUHJDYk93N05DV2RNZ29JTjRwTTNBZU5rRVd1Q1R4emlPYm1ReHV6YkRZSTlHT1AtMmpkdkhzQQ?oc=5",
-        "date": "12/17 03:52"
+        "type": "neutral",
+        "title": "Anthropic Stock Could End Winning Streak After Clearing a Big Hurdle",
+        "publisher": "Barron's",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80QXk0eUU4V2Z0Q1JRVkIyZkxBc3RUaUNRQjMzZHhzMUFrZTZZT1RVTWZxcDB6dHNmRDdmSk90cTQ0M3lDT1NOMkx1XzQxc0lVejJtVmdwT3hHUGhyN0dOTGF5by13eUdMc1B4QVV5RlcydW1P?oc=5",
+        "date": "12/17 02:26"
       }
     ],
     "AVGO": [
-      {
-        "type": "positive",
-        "title": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTnNkVGpmZUhmNEpBNFluZC1DdUx3MjRHR3doYjdDX1g1dEc5NDR5R3l3alpPek5VbWJBNUZvN3M1MzlsOHd3QWtreVJ5UHBBN0ZNa2k2a1NLV3haWHdtMVBETmtqSFFDQlFOaHEwRFRzOUNHY0d1ZEpsZTI4LWZmVEhZNFJOdDhuaUw0Nl9Ydw?oc=5",
-        "date": "12/16 16:44"
-      },
-      {
-        "type": "neutral",
-        "title": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One.",
-        "publisher": "The Motley Fool",
-        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX1dEcl92R2JfZlV1Z0tjanV2Q3NSN1BXb3lIdlFGbXJzamF4QmVyVUhQb0Q4NWRnZmZ5SWk4Rk4yai1QaWxNWVdRVUJGdGhoYnQ1WEp3TXFFZnd2c2x1QXVqQTBFbUloZFY2WnVqRTRlWEVWUVgzUW54RGxjNUJvS1ZJay14WlNTTW44LUwxSXBNUDlJQUc3dXBsZHRqOHdCN0hfc2o5YzV5VmF5QkJHWFZCeHdCY1AtaDZFdUprandxbnFjclpReF95SmhsNVRqbmF4TUFRS29leHVFRkc4ZFZmNXV5RWZ2WG5RUzgycXBIZms2dzRJb25vWVlydw?oc=5",
-        "date": "12/16 03:15"
-      },
       {
         "type": "neutral",
         "title": "Prediction: This Will Be Broadcom's Stock Price at the End of 2027",
@@ -944,11 +933,25 @@
         "date": "12/16 05:25"
       },
       {
+        "type": "negative",
+        "title": "Broadcom (AVGO) Stock Fair Value Edges Lower As Analysts Weigh AI Strength And Valuation",
+        "publisher": "Yahoo Finance Singapore",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdlBqdFExQ05LSHFUNHpqS2tBNFkwdnl5WmR1Q19tNmtldmFNaEFvekg1TUt0NFBNUzQ0YkxadFN5NTU2SDl3SHNJNjdUc3p6aHBqaXdWeVM3SFpPdzQ0NHlnMzFMMzYxNU10Ymxxb2V2TzIxRzJjaVhzSDZYeEd0N2VvQmhvZw?oc=5",
+        "date": "12/17 11:11"
+      },
+      {
+        "type": "neutral",
+        "title": "Prediction: This Will Be Broadcom's Stock Price at the End of 2027",
+        "publisher": "Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSVJ2U0ZOdEk4bF9mWFllN0N0YUZfUktKWkY4YXhjQzljZEpvYm1OQmRVVUh1eVMxd01ROE1WRFRYbm1TczhPTjV3NGVzNmd2WThtSTRTWklfT0ZCa3JkUFRKcnJ0T2ZzQkN5b3lCUlg3aEcyLVl5LS1xWHVGVWNiaW1nUHp4d0lKeHhr?oc=5",
+        "date": "12/16 05:25"
+      },
+      {
         "type": "positive",
-        "title": "‘The Robust Growth Continues in Q1 2027,’ Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally",
-        "publisher": "The Globe and Mail",
-        "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOQnRuSDhGTGVkN0xXMXFBREZCN3B6S0J5Yk5nMkhaV2lqWHlSNk11cFo1WGo0SGotSGR1SHlWcHE0RkU2ZkFwc3FtdVQ1VmgyVXcxM3ZaMnN5Q0lfSmFZOGZzTnB4X3ZCOTdnTmxaSkxxeXBkNk92R0F1cDNGUjlBNXAxcWkyS0lGVGhfQjQ5UGNZNGNqMmlBMnh6UGNsWWFBbFlaLXp5WjVnM0hkWmtOVVA5b3Q3aFRNbGQ3c1c0M3FGN2hQSU15SFBLWUs1ZEZjcTJQUDhUX0lrSGZpdXRCR2RLV1ppRHR2R0JHM1JpakRUMk5tblpHM2U0NUU4dHNxdTlKRG5KWk5NMnpEd2xRblJXdHFXQTFHdGZFOHJpZnoxZFJKd20yb0pR?oc=5",
-        "date": "12/17 06:20"
+        "title": "Investors Are Gobbling Up Broadcom (AVGO) Shares Ahead of These Shareholder Initiatives",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMmVHcGFnTzJVOGZmVFdKNlctZzNzcTI0X0p3Wm9TM3ZjaWYxS1FRMmFjOUN5YnZHSkdYMWNmempfMmlFUm5RVjBOLTJfNHY4aHFtWC1RdThibnp1TEpoSFF5UE4xWW8tSl8zblFzMGh2eFBhQURBeEpCSnhERGJDcUEwblJTbURhTlUtLXl6SFhsUE5EVXhGcldWSGNMT2JCSEpBekJKWQ?oc=5",
+        "date": "12/14 11:45"
       }
     ],
     "BE": [
@@ -960,11 +963,11 @@
         "date": "12/14 17:35"
       },
       {
-        "type": "positive",
-        "title": "Bloom Energy (BE) Stock Sinks As Market Gains: Here's Why",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORnExeUllQUFKd0kzZTdOcjU3XzRhQ2pCSDZOTVA2ZG80dkxySExYTGZiaWtQSjZvRlZxZjBKQ0hveE1ob0Jnbk1qUHEtTDR4ZjVvSTRSLUNKTG9DX3NzM0xuZmk1Q1VtMkFobDhpMW4taS1rWnhkWFpSTVowbjI3VzR2anpVV0Y0UjNVZzBJMUJpY21ydHVrQTNoU3Y?oc=5",
-        "date": "12/12 07:00"
+        "type": "neutral",
+        "title": "Bloom Energy Corporation (BE) Stock Forecasts",
+        "publisher": "Yahoo! Finance Canada",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeFlQUk5kVGhnMjM1M3hvNUhKczBGcm13eVlLSTZha1Nkc1FxUmlfQldfQUkyWWRCNHZfcHhKRS11X3JIZnNFVW80TklwdWNVSnlnNnRScU1ZSGt0TDRCNUc4cWJVUHUwT0lBWHR6dHUtQjdNbE1xVVVUWmMwWGZFVk5veUJIVm9Mckk0YVVwZGlIbEE?oc=5",
+        "date": "12/17 07:48"
       },
       {
         "type": "negative",
@@ -1005,19 +1008,19 @@
       },
       {
         "type": "positive",
-        "title": "Oracle Shares Gain 1.74% Overnight - Meta Platforms (NASDAQ:META), Alphabet (NASDAQ:GOOGL)",
+        "title": "Alphabet Stock Moves Higher: What's Going On?",
         "publisher": "Benzinga",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX2xmWlZoam5zT2xwSzl0b3EtcTZWblBPckhxYmRPY2c0OWxTQTZtb1lIUmpXSEUtaDdkNlRxLXhYU0tDS1p3YWhJalE3OWJXTUxhR3Zlb0V0Z0p2SkFsS1lYam9jSUpKN0l1WFV3Sm02UVYzS21KM0JQMGdWWk9uVy1JYmtnRU1GX1VuNnFVdGpQZTJSYk1SVGlROHFWaUdQMExRejVrdm9XSjVTcHppbHlGUQ?oc=5",
-        "date": "12/15 13:47"
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdlRleTNET2steTdGdmVyeE12OE5LT09zbUF2eU5vZnBveldFLXo3UE5GZGVVVEpGbm1LZHRtZEZ2NmVCeVB0aUo3T0pRRkdrSTJTZEZEaklGeEtpVm45VWYycmZvbzc2cUNOQlZhcFQ5LURYajl4akhKWEVmdlJlVXRteW9Fa2RxXzZYckVzRkVnM1dtMlFTVGxXNmpwaEhWVVdUUi12b2Q?oc=5",
+        "date": "12/16 00:07"
       }
     ],
     "LLY": [
       {
         "type": "negative",
-        "title": "Eli Lilly (LLY) Stock May Be 21% Undervalued Following Obesity Trial Results",
+        "title": "Eli Lilly (LLY) Stock Declines While Market Improves: Some Information for Investors",
         "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb3JreDJ6cXRZZllIUzc1NFhaNDhRazJDSFJQLVRVTzdDLXI3RVdvYzVqN1NxM2pZZ0ZXdFV0UUFMUnA4aUpqdkV1aEVFVl81eVhqSHJCZVhPWmJKNThoRFE5LXBHNWV3SVpRUjVRbnBsT2UxQy0tNEo5WU5LNzgwTXNLS1ItakFlVmdhbGhFN1NkQQ?oc=5",
-        "date": "12/14 22:09"
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZjFrVnl1UzlfMXl2ZEM2WFc5V0I4VG9LT2xrdHZNdWtVMnRRdmluY05QZ18zWkZpLWg5RjVzREEwRkFDYWFKQ2ZMa3g4TjZfeFU1MjZsZFVRaUo0enBsalkwYUREMEJzN1lVVlZjS2lfLUpDQ3ZiOXRwSkxMZGpKZEhKVXI3dG41MlNURHczYkl4YTB5RHppeA?oc=5",
+        "date": "12/17 06:45"
       },
       {
         "type": "neutral",
@@ -1035,10 +1038,10 @@
       },
       {
         "type": "neutral",
-        "title": "Why Is Everybody Paying A Premium For Lilly Stock?",
-        "publisher": "Trefis",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbDhFbm96NEZYV3hjZXpXdHFhdHB6ejV4OXJfT19CWVdmUWpEUlJsajJJa2NTcmVLT0NxcGVqTWthOW1zajVwLW5peEJJMlo5anAzbWJHcDhmOTdVZTkzTFYtWk1tTzRVeDRLYkdoY1VsWkl1c3pjLTdPcDF1M1p5eGIwdi14SThEdlZFWVNkRzVncWo3TGw2Y1Etd3FtMUhnWkJuR3VlRWFHUE83VFE?oc=5",
-        "date": "12/16 17:50"
+        "title": "Eli Lilly granted EU approval for Foundayo in obesity and diabetes",
+        "publisher": "Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQakhhMXdWVzNOQy03VTVPd2x1MV9PbGxoWGFmM0ExYVlpdXNTUFlBMFI2YXZuZzRTdVdBQ1hIMWEwOEVLOEdhdzVPSzMxNXRwb0x6bHRoY0RNaG5LMmRHN2lSSmlqM2FGU2FlUlVqVWs5LTlPbUZ5YW5VeHB0YldMY0Z2VWlVbVZtNHJObDdjLXdHb1otYVBCUnBUcWJ6R3hiZTk5QjVQVHgtN1ktazVibVBvdk1WRlZSUl81S3U5ZE5XYjJBTmMyMUU1Z0ZLQQ?oc=5",
+        "date": "12/17 00:06"
       }
     ],
     "QCOM": [
@@ -1050,6 +1053,13 @@
         "date": "12/16 02:13"
       },
       {
+        "type": "neutral",
+        "title": "Qualcomm Could Be the Sleeper AI Winner Nobody Saw Coming",
+        "publisher": "24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYUNrWWxEbWtfdjZCYjh2WnlmamU0T0VWb3NScE04QzJoSlJoSDQ2MEp2US1DdTlmaG1GS3Jhb2NjdDVCQVNtWUthajhHRVVOSFE0TVJ6WlFacXJmNkloZXRySlc4d1RLOXJ2WmluSlpnTHFJMFlZTXNHV0VIcjZISzU5S21fTS13Sjcta2U1YVhTLVYxYVJoYkZvSDVnTFUyaHFZ?oc=5",
+        "date": "12/17 03:06"
+      },
+      {
         "type": "positive",
         "title": "Qualcomm gains 5% amid technology-sector gains (QCOM)",
         "publisher": "Seeking Alpha",
@@ -1057,18 +1067,11 @@
         "date": "12/17 03:42"
       },
       {
-        "type": "negative",
-        "title": "Qualcomm Is Down 13% in 2026 as Its Phone Chips Slump. Time to Buy the “Non-Handset Revenue Inflection”?",
-        "publisher": "TIKR.com",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcm4xNzZ5cC1nU2dNSDBsR1FIa0VpYUp0Yk1fejAxMWp1M19rREZKaWM5T3VncDRuSTdIOFdQLUxBSlBzeWNGemJYaUlFRDRrU2h4RGQxTmh6dW1EUGtCVHhDcHV2Qk9RWkhTaGJ0TE9YcmZmLTdxQ1RpM1F4bTlJYlppM2Fyb0NFT3FlRjh6UmVpWnNJRi1iRV9NOGhOVk9qelFGYWZqYXQ4RDVzUnp4QkVVQUo4dTRRcElMWVRob0YtNzg?oc=5",
-        "date": "12/16 07:32"
-      },
-      {
-        "type": "negative",
-        "title": "Qualcomm Stock Hits Its Lowest Since July",
-        "publisher": "24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWHhFZWhoazBhNk5kcVdtXzZsNzZULWgxY29YamtOS05YMENiN3Q2Zkx2N1daVWsycTlmTHIwMnh6SjBCOW9udU0zVWtHek4wdEVnSmw5Nk1QWDhDNGNBcTRrRzdxcXZ3WVI3SUs3RFZqNFVTMHc4ZXpFeEhDTnZZeWR4SGNXcG9RaVF5WU1B?oc=5",
-        "date": "12/16 02:13"
+        "type": "neutral",
+        "title": "Qualcomm Stock Slides As AI Boom Squeezes Smartphone Chip Demand: What's Going On?",
+        "publisher": "Benzinga",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc0lqbGNIQ0Fkamw5U3lQN3pmSnVleldocnl2TWdRNXU1RzluQ210dUQ0R0k0Q3d0VURPTTlkazRyS0dtTHo0ZGJMbEtldjVTVFNpb3ZlSE1waF9aTlM0akE0VDBTTlcxRnlURjR0X2FFN1g0TVNOODJJMkJNNUlIekFndERxS0dhUUkyazdUalNJVTd1R1JDNUZWWjdiZ3lUQ29ScGRjRU5Dcm12TU1FX2lGQVNLc2R3TkJlbmhDdWdXYzRyVTNiLXZBWDVuY2s0SXY0QkMzbw?oc=5",
+        "date": "12/15 05:03"
       }
     ],
     "VRT": [
@@ -1081,24 +1084,24 @@
       },
       {
         "type": "neutral",
-        "title": "Vertiv climbs 7% as technology shares advance (VRT)",
-        "publisher": "Seeking Alpha",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTGJxSldsZmhqdjNYZDZXbl9XV0h5SkhBcXVCanRCdUl6eFphV0RGLVZfVUR3ZU56WV9LRTNyTUYtb1hBZm4yekZ2YnhwcVhsNng2Z1lIbFRLZG1FcndmdkdhdXhqVkpNVUJGeFZWV1NLSGdhWU5sRkdKSS1ObUFFOWVnVjJxVk1wNHF2N2ZKVDBKeTFZ?oc=5",
-        "date": "12/17 03:59"
-      },
-      {
-        "type": "neutral",
         "title": "What's Going On With Vertiv Stock Wednesday?",
         "publisher": "Benzinga",
         "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSC14emZ6bU80aXRsaEJUM1g3dDNmNzFlXzNHVTNNRkFlX3NBYThrZkQ3eDhjZy1aU1hIUjVvMUZXcy1yNm5idWk2UWhSSUxIRDBUeW84SUgzOUFVQ0pYOGdQbVlYb3lnNHktSnRQdmFaRUVxM081X1pTRWtGLXFuRVM1eElyYjdHV1UtZzY0RDBUcXFpenhLWWVZM3RJX0p1SncyYlFB?oc=5",
         "date": "12/16 20:31"
       },
       {
+        "type": "neutral",
+        "title": "Vertiv climbs 7% as technology shares advance (VRT)",
+        "publisher": "Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTGJxSldsZmhqdjNYZDZXbl9XV0h5SkhBcXVCanRCdUl6eFphV0RGLVZfVUR3ZU56WV9LRTNyTUYtb1hBZm4yekZ2YnhwcVhsNng2Z1lIbFRLZG1FcndmdkdhdXhqVkpNVUJGeFZWV1NLSGdhWU5sRkdKSS1ObUFFOWVnVjJxVk1wNHF2N2ZKVDBKeTFZ?oc=5",
+        "date": "12/17 03:59"
+      },
+      {
         "type": "positive",
-        "title": "Vertiv (VRT) Stock Jumps 7% as Tech Rally Snaps Two-Day Slide",
-        "publisher": "GuruFocus",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeTFaQUtTUHAxWFNaeXA2MXp1MU1ZdzFpUEVMcTR6eHFIWWoxNUJUTnduWmtnQ2RZQTE0THhlNjZZTHVxOThFY2c0WmxZNFNKenpKelNpTC1jODg2TnEzWEtVSC1CdmxvdjY0SHpPbmQzWjE1bE1BakNWMU1RUm1XalJ3dVhXUktlNUpyNGlwZHJGTG5rd1htMUIyNXQ?oc=5",
-        "date": "12/17 05:05"
+        "title": "Why Vertiv Holdings Co. (VRT) Stock Is Up Today",
+        "publisher": "Quiver Quantitative",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTGFBaGhZdFNwNlk3M0gwYWgtV0VvcVUzaGc0YjlGaUZpREN0RllOTUtEUWNiS0g3VExzb29nZDZwOGtPYlRnZTdIVmppUHlzRDdpa3J0RzllTWlKRVYxSnRhMzJHRXh3SGZGMjFhREplZzM3OWxlQzJJc2dZcUwySnZaY3FFbFEwX25FRw?oc=5",
+        "date": "12/17 00:35"
       }
     ]
   }
