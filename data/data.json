@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:57:24.337726+00:00",
+  "updatedAt": "2026-12-20T17:35:29.618836+00:00",
   "market": {
     "cards": [
       {
@@ -29,8 +29,8 @@
       },
       {
         "name": "원달러환율",
-        "value": 1347.0,
-        "change": 0.61
+        "value": 1344.02,
+        "change": 0.39
       },
       {
         "name": "KOSPI",
@@ -674,7 +674,7 @@
               1340.89,
               1353.2,
               1338.8,
-              1347.0
+              1344.02
             ]
           }
         ]
@@ -896,6 +896,13 @@
   "news": {
     "ANT": [
       {
+        "type": "neutral",
+        "title": "Anthropic Stock: Why Nasdaq 100 Boost Could Fade As More Shares Unlock",
+        "publisher": "Investor's Business Daily",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT3dEWE5YVk9paTRDUmJkRXhuU19jcVM2X2U3a0FtRzY2MVZwbDZrVk1jbjJhMlRwNGNVMDBOMGpMdkJGNW5rbWZZMjJWOEJwUEVBTGNLOWRRUTlaU011dWg1NmxsbWtjbG9lNW15TU9RMmJSVm9OSTBZc0Z3UUlSYkw4TW9pVmxiM2pPN1Nn?oc=5",
+        "date": "12/20 23:05"
+      },
+      {
         "type": "positive",
         "title": "Why Anthropic Stock Is Up Again",
         "publisher": "Yahoo Finance",
@@ -903,11 +910,11 @@
         "date": "12/19 04:37"
       },
       {
-        "type": "neutral",
-        "title": "Anthropic Stock: Why Nasdaq 100 Boost Could Fade As More Shares Unlock",
-        "publisher": "Investor's Business Daily",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT3dEWE5YVk9paTRDUmJkRXhuU19jcVM2X2U3a0FtRzY2MVZwbDZrVk1jbjJhMlRwNGNVMDBOMGpMdkJGNW5rbWZZMjJWOEJwUEVBTGNLOWRRUTlaU011dWg1NmxsbWtjbG9lNW15TU9RMmJSVm9OSTBZc0Z3UUlSYkw4TW9pVmxiM2pPN1Nn?oc=5",
-        "date": "12/19 22:39"
+        "type": "positive",
+        "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade— ANT, BB, MSFT, NKE In Focus",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOThLenQ2RWdkNzZfUm1KVWJoRjhwYVpETzN2NUJZYWtmanBwUkcyN09OREtyb1JuNVk4RDNVTVpYckRRU1FWeHlCWlhKaC11N2Z0RzJjdFlvZnFGUVJidkhFdHpPQ2ItdlNTVENJVXByRUlLZ2p0SmxOYkdGb29WV0t2RzhEaUJJVUhOUWh4b05HcXgz?oc=5",
+        "date": "12/19 10:02"
       },
       {
         "type": "neutral",
@@ -915,16 +922,16 @@
         "publisher": "Investopedia",
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM3lTZ21KT0dteGZuTlh0bFlfdUg4bFh6RXh4RDdPWUcyNHd5S0JOMlZVMnlGNlZQdkx2NHBNRTRIUGdUd1ZWMWE2YkJQUy1JaTZSM29BeHU3akxkck9hZ1BlR2MySWJwRWJybXhDeHBOSXBTbkVyUXhfQVVjUVlTR2NVYVUwdjZnejdaMS1Bak8wZDJ4UTltMDA5bEhVVUhfUHkweDVHdWxBUTBpR1ZOLVNVYlpkTGM?oc=5",
         "date": "12/18 19:00"
-      },
-      {
-        "type": "neutral",
-        "title": "ANT Stock Alert: Daniela Amodei Just Became the Richest Self-Made Woman in America. 10 Things to Know About Anthropic’s Co-Founder",
-        "publisher": "Barchart.com",
-        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOMmVGek45a1NCeFc3MUtnLXFTeDdqRW96cDItT05GTzZOZGVQcWNFcEZCaHhPQkY0X21JYU5rRWpMNk9GWng4ZVBidlB6Z0taVE83LUVBbnk0eXhPNmRIUVFSWjg1dXVfRFRXLWdFb2c0MUEtX1FpbHRNS3FZVHpILUdvQVZfN1Y2Z2x4alNQbWp4MWJkd0VWanh6VUhLUERXc19hdUZtZFdmVFJxWEpsUVRxYmZzSFpJM09zVzYzVi05cWdrSWRTVTFJa19ZWGFHMDNHUWwydjFZRDNjNjNtMWpBOHpPdG1DdE9xNjNkQV9POTFsazk3QWZMQlY1clZ4?oc=5",
-        "date": "12/18 07:01"
       }
     ],
     "AVGO": [
+      {
+        "type": "neutral",
+        "title": "Not Nvidia. Not Alphabet. This Is the AI Stock I'd Buy With $5,000 Before 2027.",
+        "publisher": "The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcW9OeFZaS3Fjcy11di1lbWxCRmtZYnJoTWRKemRUMGtSY1FxbjAyLTVocnFPTUQwTDJNNkpoZk96Tzh6QkFzMjYtQ2ljbmtHak5fQ2hYeFdDTmJWN3VMbzlDSllqbEpROXFobzc2RVcxRUVBbm1ReWpudU9RZmxjN0dlZU4xNVNEaUVjNTcyNTJHTm5sUlNIMnN6bzBRZlVCTG9ZcVZMQk50elRwSXkxck80SQ?oc=5",
+        "date": "12/18 18:06"
+      },
       {
         "type": "positive",
         "title": "Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report?",
@@ -945,13 +952,6 @@
         "publisher": "Yahoo Finance",
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMDNJcWVlYndYaWJELU82N254VWcyRXBScUlfSmRaVi1ZUzN4bmM1MGpjZFR3ZHM3UFpZbmd0NUVjUU9IaGV6cnFnamIzdFNMaGt5WUhpMmVWTEFQYURDMTJvX3YyWU90QUxJNWJLUndwRjFfdlRwazdocG1iQXNVcjBjM3J0ZUczWnNob2hjMXhjSUxXRElVdjdR?oc=5",
         "date": "12/18 06:20"
-      },
-      {
-        "type": "positive",
-        "title": "What Could Send Broadcom Stock Higher?",
-        "publisher": "Trefis",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYnM4ZVdVYXoyNm94aUQwSFlUcjdQT0VrQjF5QzJxTHAxVjVhQ1dFQVF6UmphMnFIMkpkaktld0QxS09nQUl6U05CZ1NyU053cXIwWV8xOUF6cWlLQW5JcEVBeEMyVHUxcVppUmxzYlJMTDVDdnBodVlHbmJZcDB4WUY0R0IyQjBqWHhidHlqa1MtX3JQOC1LLVJiRWdoak0?oc=5",
-        "date": "12/18 19:03"
       }
     ],
     "BE": [
@@ -994,17 +994,17 @@
       },
       {
         "type": "positive",
-        "title": "Alphabet Stock Is 30% Off Its High Near Its Cheapest P/E in a Decade. Buy the Dip?",
-        "publisher": "24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSkpEWnlLN3hHNk40V1cyakg3dC16MENwQUxzZ2FjSEZMZko5VHZJVjFCSF95cl9Ed3l0YmFNZGtUdy1CbVNkTktOWDhYdmVFM2RaczFFMU45QUY5MWVlT3UwMlR6SWZZSXh1dFUxdDZvOHhKQVpqQzZyMXZXbnJKMXVQVndNUDlXMHpheExaN0RsVnl4Qk9VUFRyYXFEWmk4eG1SQXN5UnRnLXBWNUZSbE1ad3YwYS1KOXR5aV9qOFA?oc=5",
-        "date": "12/19 21:47"
-      },
-      {
-        "type": "positive",
         "title": "Why Alphabet Stock Is Rallying Off a 52-Week Low Today",
         "publisher": "Barron's",
         "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ec3BzWkl3TVNRN1gtbkI0c2FMbnFyVHpRS2Etemh2MlVTMFY2THZWWU0ySy0wa1dvbV8zcnBfU0pSeDZ6cW9qeXBXQ3MyaHlTeVl6S0FiVlJseTQ4X3VIc2g0ajVELTdWTGpVOV9wU2xVYUpaTWJoVw?oc=5",
         "date": "12/18 03:29"
+      },
+      {
+        "type": "neutral",
+        "title": "Amazon and Google Now Own About $575 Billion of Anthropic Stock",
+        "publisher": "24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX0RrUWsybGpiYzFyLTcyUXdBX1NBVG9iR0g1RkNHYkpYZmpfOEFGMy14UDZ6YlFiQTlLRWJBQWJKeTZjaU9CR1Yzenc2S0I3NmxDU19tNVdydXR4c2xtMzdwSmJ5am5RMTRuN1lKZDFQMnpaNjgtakJUY216UWRQQ3BQcU5MNGpXSjZURVloU1pSR2VOaEtINWdTRW9EUXl4Wm1jTWtnNDdVZw?oc=5",
+        "date": "12/21 00:38"
       },
       {
         "type": "neutral",
@@ -1038,10 +1038,10 @@
       },
       {
         "type": "neutral",
-        "title": "Eli Lilly and Company declared a quarterly cash dividend and authorized a new share repurchase program",
-        "publisher": "Nasdaq",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaFR1MHQzUXhiSlBteWlESWdqMU4xNU1xd2YtNVZPdlZHZG1wbUsxSXNHQnVMc0FUdGNVLXQ3Vmo5N2pGNWJJZnp5dTdFUkpOMWd6bmR4Nl9CM0NQYV9lSTl6Q2daYW9TU24xZmRieHpzRThLOGp4d3ZRUzJUYWVJOGEzbm1EZkl6QW9qNzdaRm9Na01ZMG91emV2OHE3TTNQbU5fUnpSZFpQTlhhc283TkxkaWJFUFNMcmVyQWlJVQ?oc=5",
-        "date": "12/07 17:00"
+        "title": "Is Eli Lilly Still a Buy After Its Huge Run? Here's What I'd Do Before 2027.",
+        "publisher": "The Globe and Mail",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNzdJRVdyOVcxN2cwMGhUX1NveVZMeG1jTmZwdjZ4bGtxWmZINVhUUV9ib2x3QmxaaGE0YW1pbzBiUE9oQkFxWW94ZW9QSWsyc1lnLW5xalc4SGduSW1MZENTNW5PREc0c3FuYmhzZURTRUcwalVaV1V1YU9XNFJoLTNUTHRWV1FkY3BmZVZnSUswUk5XSFFzRmJjZGJIZEpod1VkNWk0eXh2a2pkSmptSl9DZ1NZNmxSSFcxUWpxQ0pWeFlLdm03MWlUUUcwVkRJZi0xZ3RETzdmbkJramRfQUhvQzFLRkxDbDBCTQ?oc=5",
+        "date": "12/20 21:37"
       }
     ],
     "QCOM": [
