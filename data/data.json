@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T00:01:21.314711+00:00",
+  "updatedAt": "2026-12-21T05:58:28.875651+00:00",
   "market": {
     "cards": [
       {
@@ -29,18 +29,18 @@
       },
       {
         "name": "원달러환율",
-        "value": 1342.78,
-        "change": 0.3
+        "value": 1332.14,
+        "change": -0.5
       },
       {
         "name": "KOSPI",
-        "value": 5150.48,
-        "change": -0.06
+        "value": 5278.9,
+        "change": 2.49
       },
       {
         "name": "KOSDAQ",
-        "value": 746.92,
-        "change": 0.47
+        "value": 757.61,
+        "change": 1.43
       }
     ],
     "groups": [
@@ -674,7 +674,7 @@
               1340.89,
               1353.2,
               1338.8,
-              1342.78
+              1332.14
             ]
           }
         ]
@@ -742,7 +742,8 @@
           "12/15",
           "12/16",
           "12/17",
-          "12/18"
+          "12/18",
+          "12/21"
         ],
         "series": [
           {
@@ -808,7 +809,8 @@
               5010.04,
               5039.69,
               5153.66,
-              5150.48
+              5150.48,
+              5278.9
             ]
           },
           {
@@ -874,7 +876,8 @@
               740.52,
               732.52,
               743.46,
-              746.92
+              746.92,
+              757.61
             ]
           }
         ]
@@ -893,6 +896,13 @@
   "news": {
     "ANT": [
       {
+        "type": "positive",
+        "title": "Anthropic (ANT) Stock Surges 13% Ahead of Nasdaq-100 Debut. Why Is It Limiting Claude’s AI Research?",
+        "publisher": "TipRanks",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ3UzdFhGTjZHTFNLdWpEV2J4UTZYSnFMalptM0JqT2g4Q3M5eGZwQkFXZkZMNC1kSDhHTlZ6Y1Z3MjhhdExzZHFqc0RWZ1BaUlU2SUxnNXJLLWY5TW9ScUdZck9zaEdGdEFjYlpZeUNTMXhVa0FDdHFzaDBSY3BXbGFFRk9uNTVqWHBWWGVaQkVNQXVaVWx5em9sbHNkby05SXhDTlBxaExsdE1tMThYaE9mNzlTNDBVMkZIb2lMTWRYdw?oc=5",
+        "date": "12/20 19:59"
+      },
+      {
         "type": "neutral",
         "title": "Anthropic Stock: Why Nasdaq 100 Boost Could Fade As More Shares Unlock",
         "publisher": "Investor's Business Daily",
@@ -900,25 +910,48 @@
         "date": "12/20 23:05"
       },
       {
-        "type": "positive",
-        "title": "ANT Stock Forecast: Anthropic Shares Rally Ahead of Their Inclusion in the Nasdaq-100",
-        "publisher": "TipRanks",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPX28wSlFFYjViMFZqMWV2S0hLeUpFS0QyWE43SElBWFNoQjhhVV8xQjJJTGpmT3I1RzE2QTZEN3NmbWE0NFdhQWpzUGxFSVEtX2FnRVJVNFB2ZGVCM0ZvMU9TYXhoby1UVGJyNkNnRHRFLXltZk9mcm03aEVITjFna09DYmh4S05ld1N0c25xTlJzNW55OGtNaHJOZkhndkFfR1ROZXlBRE52Y1dhdFB3emY5Y0g?oc=5",
-        "date": "12/19 02:36"
-      },
-      {
-        "type": "positive",
-        "title": "Why Anthropic Stock Is Up Again",
+        "type": "neutral",
+        "title": "Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN Stocks In Focus",
         "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNREtyZEpLSERaT1NCc3hRQjRZU0d4Sloxb0RNNVlGVkc0Ykw2LVF1bklxUXRNeXlMUWxDbmozeFo0bndrSElTSnFRaU5faUotSTBEc1R1QXQ4eFl3SEtjM3VmbFdoekd0eC1vUzFTWWxSMnpGWFpON2pXd2lxUm9ZVmNxSDVxbFNxRkE1Y2o0RnoyVlRH?oc=5",
-        "date": "12/19 04:37"
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVjBuV21FWHJzM3p6ZGJDZjlUQ3NFVllHRUJGT0R5emhtZURJTlVsRjViWmkyNkZzN2RsREdaLWEzRDJueWpYbEhLbm1LSl96ZS12YlBfY1Q3WDJuRkhoZGpURzBxQmxzbURfd0NUNmc1TE1OWDNNeDV0Ymp4TDljSEs5d2RqWExCT1RTa1hiZXk?oc=5",
+        "date": "12/21 13:01"
       },
       {
         "type": "positive",
         "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade— ANT, BB, MSFT, NKE In Focus",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOThLenQ2RWdkNzZfUm1KVWJoRjhwYVpETzN2NUJZYWtmanBwUkcyN09OREtyb1JuNVk4RDNVTVpYckRRU1FWeHlCWlhKaC11N2Z0RzJjdFlvZnFGUVJidkhFdHpPQ2ItdlNTVENJVXByRUlLZ2p0SmxOYkdGb29WV0t2RzhEaUJJVUhOUWh4b05HcXgz?oc=5",
+        "publisher": "TradingView",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSzZ4Szkzdm45Mzd3WTRYV25PaFRCbHEzLXRYc0dUaUE0YWtlVzV6ZF8xMURqTUprTWhKX1JBZmRkaVRYNUZuTFNjaUpsWGFnMnd4b1E0RnpYZ1BOS1hSclRUVExzeElJYmh0LVJYS3pIMmpwSlJ5SDV1UGFka0dhbTJXNXRZaVJYUXdQV0gyLWNHWFU1NkgzcTFNZEQ4ck5EaFRidERIZEQ1aEdfSlRISTZHcExtN19aN0xtS0Vtbk8tbHZNbHlkdS05Ukx5Uktsejl3N1A3a3RhREk?oc=5",
         "date": "12/19 10:02"
+      }
+    ],
+    "AVGO": [
+      {
+        "type": "neutral",
+        "title": "Not Nvidia. Not Alphabet. This Is the AI Stock I'd Buy With $5,000 Before 2027.",
+        "publisher": "The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcW9OeFZaS3Fjcy11di1lbWxCRmtZYnJoTWRKemRUMGtSY1FxbjAyLTVocnFPTUQwTDJNNkpoZk96Tzh6QkFzMjYtQ2ljbmtHak5fQ2hYeFdDTmJWN3VMbzlDSllqbEpROXFobzc2RVcxRUVBbm1ReWpudU9RZmxjN0dlZU4xNVNEaUVjNTcyNTJHTm5sUlNIMnN6bzBRZlVCTG9ZcVZMQk50elRwSXkxck80SQ?oc=5",
+        "date": "12/18 18:06"
+      },
+      {
+        "type": "positive",
+        "title": "Broadcom: Why Wall Street Is Still Too Cautious (Rating Upgrade)",
+        "publisher": "Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNC1BU0luLTZLMnlpc2JOd252Y1JlR1VQUUFNM254YzV2R1JtSGJESkdSellGUU9vdjFOaGltQzlJZFcxeW1SUUlHalFkWUNiYWg4TVQybmFxQXQ5SlRSTnJuQV9MZDJ5MDR6UGM2MkJnOTNhdUtnSG5vVFNmQk0zYWpOcG90aWs?oc=5",
+        "date": "12/19 00:09"
+      },
+      {
+        "type": "negative",
+        "title": "If You Buy Broadcom (AVGO) Stock Below $400 Per Share, Could It Make You a Millionaire?",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMDNJcWVlYndYaWJELU82N254VWcyRXBScUlfSmRaVi1ZUzN4bmM1MGpjZFR3ZHM3UFpZbmd0NUVjUU9IaGV6cnFnamIzdFNMaGt5WUhpMmVWTEFQYURDMTJvX3YyWU90QUxJNWJLUndwRjFfdlRwazdocG1iQXNVcjBjM3J0ZUczWnNob2hjMXhjSUxXRElVdjdR?oc=5",
+        "date": "12/18 06:20"
+      },
+      {
+        "type": "negative",
+        "title": "Why Is Broadcom Stock Trading Lower Friday? - Broadcom (NASDAQ:AVGO)",
+        "publisher": "Benzinga",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPczUxblR5cWR4cmFTYzM2M3dUNGg3QXFYZ3pXTU9GUzVod1J4dEVKTktyaDY1X2ZNcWx3ZUlzODZIVFNQLXZPOG9VV2s4QXU2UVhKVW5Za29lbEt6YkJFTWk4S0doZUpVdWpFdkJnNHB5OGNzMDMtRDE2QWRWRlU2R1VNbFgtWTN5U3RfVkR2SXd1RFpfaEw2TzJkUQ?oc=5",
+        "date": "12/18 21:23"
       }
     ],
     "BE": [
@@ -930,18 +963,18 @@
         "date": "12/18 04:50"
       },
       {
-        "type": "positive",
-        "title": "Why Did Bloom Energy Stock Jump Again?",
-        "publisher": "Trefis",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLVN5Nl8wUExNaEdsRTA4MVlnVG5ycUJGQnZseVppTkZLUkNVSFJUcjFBR1BEMVVNMEdPdTNEbjZEYmN4Ym11WFM4VG9CV3czYzVGLU1aWnhsRzNqR0pjRkkyN1Q2VXNYZUVjMXpib3Zadnh2VVJVQUdrNGpHSlBLRjdpdnlBWEhjUkpDbG9XMXJYQ2VnT3V3b1lwdEo?oc=5",
-        "date": "12/19 00:47"
-      },
-      {
         "type": "neutral",
         "title": "Bloom Energy (BE) Shares Just Moved, So What Is Going On?",
         "publisher": "Yahoo Finance",
         "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc080cWhHczRBNjl4a3RIeGRHZjFOYzJLY0RRd2lTeWd3NTFSRTZsMHhmcmgxaHdqRzhQdzVWZXB4ckVvU1hWMXc1cFNZclF2VzdMbk9HSjNkNXBXY0JPa2RtNW9lcmxRa1hZQjgzWjRIaDZpanRqUkR1d1UwTjFSTmZ4VXRJaXladTFUUERKT2tOUkI5QzJOWDZZWQ?oc=5",
         "date": "12/18 23:07"
+      },
+      {
+        "type": "positive",
+        "title": "Why Did Bloom Energy Stock Jump Again?",
+        "publisher": "Trefis",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLVN5Nl8wUExNaEdsRTA4MVlnVG5ycUJGQnZseVppTkZLUkNVSFJUcjFBR1BEMVVNMEdPdTNEbjZEYmN4Ym11WFM4VG9CV3czYzVGLU1aWnhsRzNqR0pjRkkyN1Q2VXNYZUVjMXpib3Zadnh2VVJVQUdrNGpHSlBLRjdpdnlBWEhjUkpDbG9XMXJYQ2VnT3V3b1lwdEo?oc=5",
+        "date": "12/19 00:47"
       },
       {
         "type": "neutral",
@@ -961,6 +994,13 @@
       },
       {
         "type": "neutral",
+        "title": "Amazon and Google Now Own About $575 Billion of Anthropic Stock",
+        "publisher": "24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX0RrUWsybGpiYzFyLTcyUXdBX1NBVG9iR0g1RkNHYkpYZmpfOEFGMy14UDZ6YlFiQTlLRWJBQWJKeTZjaU9CR1Yzenc2S0I3NmxDU19tNVdydXR4c2xtMzdwSmJ5am5RMTRuN1lKZDFQMnpaNjgtakJUY216UWRQQ3BQcU5MNGpXSjZURVloU1pSR2VOaEtINWdTRW9EUXl4Wm1jTWtnNDdVZw?oc=5",
+        "date": "12/21 00:38"
+      },
+      {
+        "type": "neutral",
         "title": "Alphabet Stock: What Is Behind Thursday’s Move?",
         "publisher": "Trefis",
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQzBLQVJyYmFQc3FaX2FscW5YbzBMaTNTSWwxMHh3MXIxZWE5cVgybWEwWDBERS1QNVpqczhtUHA2UjNVbGZUQTR3RXNpc1JmVE1vTEk3QmIzSHY3OGVaampDV05XaFd2azhrOHlLeUR3SHVGd2RmZGFMalltWkdDcksyVFRzTDRNRWNweWlhMWlibVhDbk1TQlVKZ2ppY2FxbVJxbXJhRFhFaTg?oc=5",
@@ -972,16 +1012,53 @@
         "publisher": "MarketBeat",
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOHJZUlI4cF9EOEdhOVV6VmxzR1E4NHlaZkJKQ1hROFZKTjRmUVdqdUxRbEM0cVdRZjdROGlrSk9wYmRBSHplZWxvdkpaTzJMWXVhUkVJT0EwMU5kSW1kRHpTWkJ1T2N4UXVzRXlNUVJaZ0dtYzlHczg0WkVabUFoODU4YTRuNVRBWml4b19maUJxbUFxMEV2ekl3V2lwS2w1QW80?oc=5",
         "date": "12/20 22:53"
+      }
+    ],
+    "LLY": [
+      {
+        "type": "neutral",
+        "title": "Eli Lilly & Co. (LLY) Stock Price and Data",
+        "publisher": "Business Insider",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBseldxR3dPM2NhVGR4WXg4SF9uTlVlTUhiTkREcWFjNlY1VXVDa0V4Z3JUTzhBWmN1LXBmTTh5LXhrZmhCSS1pNW0wcGQ5SGRHb0gwTnJCRlA1YUlGV1pUTjNraHdQaG8?oc=5",
+        "date": "12/19 10:14"
+      },
+      {
+        "type": "negative",
+        "title": "Eli Lilly (LLY) Stock Declines While Market Improves: Some Information for Investors",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZjFrVnl1UzlfMXl2ZEM2WFc5V0I4VG9LT2xrdHZNdWtVMnRRdmluY05QZ18zWkZpLWg5RjVzREEwRkFDYWFKQ2ZMa3g4TjZfeFU1MjZsZFVRaUo0enBsalkwYUREMEJzN1lVVlZjS2lfLUpDQ3ZiOXRwSkxMZGpKZEhKVXI3dG41MlNURHczYkl4YTB5RHppeA?oc=5",
+        "date": "12/17 06:45"
+      },
+      {
+        "type": "neutral",
+        "title": "Eli Lilly Just Announced a $30 Billion Buyback and a Dividend Increase. Don’t Rush to Buy LLY Stock, Though.",
+        "publisher": "Barchart.com",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOGU4Qi1JdzdvQXIyaU9jNkpONTdxcVlZdzJVckM5bi1PdDN0QmJ0ZmJKeTFMb0sxeUpkMkR4SE1WcG0tQUQtdnBwdjVLNHhLcEJ2N3NNcVFuX3VKWlJhYkxEaHVnb2tFWHZMYXNEdGNNR0FtbkxCZDcxY1pKeUpHRlRxdFExZ0hjN1BwWjBPQlF1SmcwYVB5RHJKYmFBc2JhRXFkQTF0ck1KRm9adWJ1VkFuczRoOUJzN3dOb0xkODJkQzJkbGI5QzBrZlFxREltbjhsWFNUdW1uUVlwRXJLdg?oc=5",
+        "date": "12/15 09:30"
       },
       {
         "type": "positive",
-        "title": "Alphabet's Bullish Reversal Lends Itself To This Kind Of Trade",
-        "publisher": "Investor's Business Daily",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRDRpcW1mZzFJTVRSM3FUcHN3LXVqZ29QMmswRG1DaDNyZkstZ3BwdFctTGN3OWhiRkV2dE9ZMmtOOXVpeXJ5dHVjUWIxQzJyaEF2UlhZMjF3SDNqVkFVN1gwbm9Eakk4RUk4Ynp3dS1WZUZteEd0T3otTDVaRGJTM2doOC1PSXdXeTB0QXlFRXJfT2tzYTJkQUJHMA?oc=5",
-        "date": "12/18 02:02"
+        "title": "Eli Lilly and Company (LLY) Innovation Day: Incretin Pipeline, Manufacturing Expansion and Growth Strategy - Slideshow",
+        "publisher": "Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdGtqZm5oLVZBc25ZNjZDanlBbXdiZDVUTVVXWTgzc2k5MXNGU3BVWHhwdzNCTlJSdzBnRUxPNkdCa1lVNXhqVTRnSENKSGFkZHd2Z2k1SU40NUUzWlROLTZyajk1U3dsbW9vWnNTbUFLQ2NodXlPa0pLbFNwa0Y3LXhtWnVlcmRrRFRrSU1wRHlMbldjOE96dkJRVXNkU0w2R3pzajZSNnBXYnRNSDV4QjJibE1oTEh3WG5KRUt4aWY4WUdncWFGWVpjR182TGM?oc=5",
+        "date": "12/20 08:10"
       }
     ],
     "QCOM": [
+      {
+        "type": "negative",
+        "title": "Qualcomm (QCOM) Stock Trades Below Fair Value After Recent Caution",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObDJDRW5KaUdxQ2V3NmpCdThkVnp1Vk1SdmlvMm40R0dTTktNbTFoaEtZY2R4aXZZZUFyczNXSUQteEo4X0ZaOFhaYmtYYkVsNmhoUW02RUZuTWR1SjNiVWd6akYySnY1Y3FKMXJkMkhfalJFUGo4UXlNbGhoN2c4WlF6VmY4SDBKLThzdE96VmlwLUVoMmJ4d3U0WEVPdw?oc=5",
+        "date": "12/18 23:08"
+      },
+      {
+        "type": "neutral",
+        "title": "QCOM Stock Alert: How to Play Shares as Qualcomm Slashes 5% of Alphawave Jobs",
+        "publisher": "Barchart.com",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcjNFdzhSMUFhWWNYdkZuaDV0NW1BUDg0TjVyN2p1YTQwd0FsMllCQ2poaDNYSlVrRVFZUU43MDFhX3ZMTEt5N2FjWEpsMEs2b2R6TnllVTUxSm5iUWw0b0hrcVRIbjY5bHBsZ3BKVjQ4UC03RTRMY1lLeFFld1pTQWo3NGFybnZWTU15aHVQVEVRN0NUM2hMQy1BT2pIekZtVWVrSmFPSzFqbmx2Rl83OFV2V1NLblFXVW13?oc=5",
+        "date": "12/19 04:31"
+      },
       {
         "type": "negative",
         "title": "Qualcomm Layoffs Are the Least of the Stock’s Worries",
@@ -991,33 +1068,19 @@
       },
       {
         "type": "neutral",
-        "title": "QCOM Stock Alert: How to Play Shares as Qualcomm Slashes 5% of Alphawave Jobs",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONkNQWTVuZERURnNiakJ5UVpCUjNBRTRQMmltSVJiUjVDU0lDX0pwTlVSQW5BdnNXRHZEb1J4MU4xM191Q3ZqcVlMbGVNcEZVaXlDSkxrRmJ6V2ZNcTVwTGtycW1xbDZrNmhnQzJ3NHBFMFRkSko5WnUyblFSNHlTN3dlVlAzSHAtdE1TSF9XSkthUGt5blBfZg?oc=5",
-        "date": "12/19 04:31"
-      },
-      {
-        "type": "negative",
-        "title": "Qualcomm Stock Slips as Company Reveals Fresh Layoffs Across Global Workforce",
-        "publisher": "TradingView",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZk1sU3pwNll1Z1JHcjdsbnh4bVB4cFZlYzQ0SUdfOXowdG83QXBaOVRtanBTQ0EtQVBXbUN6cVU5TDFxd2FsbjBuVWlLLTBjUkp0eERrNUNENlFZaVJ5cXNILWhpdmFZMHNfZnlBZ1AxNlA2cHExYVBEQ3JlT1ZhcmZMYWlmVENYZmtRaEFNanRuSGRRWlVKLVhHVTRkRGZhZmNNWmhDeFJqRkpzUG1GZ2hveTF0dWlMbWQxZVRIaHFFZG9EbHkyeml6RUpLT1VjanpN?oc=5",
-        "date": "12/19 00:30"
-      },
-      {
-        "type": "negative",
-        "title": "Qualcomm (QCOM) Confirms Layoffs amid Weakness in Smartphone Chip Demand",
-        "publisher": "TipRanks",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMHZTS19lSGJVcm1YZENsTTgyME9aWEtwNFdsYVBlemlQVjF1MkYtYnRYRUxzZVJlWjZ4WnJqLU1HYjVRZ2M1WmJrclM0SXpNcEJPLTU0WWtfb0FteFJ3ekJsanlPYjl0dVZHaXZ2MG1ybmRDQzFBenhBanM2dGo2MWRocVlZdVpBUXRLVkZZWk5ObWtGaXVjdUhyX3Nlcll1UVE?oc=5",
-        "date": "12/18 22:50"
+        "title": "What Is Driving Qualcomm Stock?",
+        "publisher": "Trefis",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR1J2Vjd2VVd2Y2dwdHNqazhYeVJYdGVqWjVvVlM3MGg5Z3JWMkU1RF9tTnpoUnlRVmJwZUJYTnR4RXhyZTB4NHRpdTlBM3JBNVhvYWFxZnNsY0dzcEk3SWhScEFfZ3FqY3EtcjI3LU5fRnhoRVFOYWtnUHhOWTh0V2pZWnUyM3pHSDBHTWdZVi0yZVVSREE?oc=5",
+        "date": "12/17 22:01"
       }
     ],
     "VRT": [
       {
         "type": "neutral",
-        "title": "Vertiv (VRT) Stock Gets Fair Value Trim As Analysts Rework AI Data Center Outlook",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWG1hRmJjVm5adTgxUkVjM0VKQS1ZNExGR1VfU3lhazZQQUc1SV9SN2k3Wl84SVRJamF6NXFyN1dNTXhrUWRQQ3NZMjRKU2xhbjBERHFqVXowSWJBMXZFbktCbFBRRVBVZkRtaDlDTHZhWWNpZXVkT0J6VWlvVjk4YUt5ZEU4MFFVaVRZb09BVUp5WjFWeFE?oc=5",
-        "date": "12/18 04:18"
+        "title": "VRT Jan 2029 250.000 call (VRT290119C00250000) Stock Historical Prices & Data - Yahoo Finance",
+        "publisher": "Yahoo! Finance Canada",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iSXBPdUQxOXphS2c5dlJVdVN6S0ZMOVJmQTZBOUZsMURRNEJ0NmZ3cGVzVF9PMnlRRWYySTdiZzQwMVp5WHRCSHBnS0VGb0VsZGNuaFZFTTc0TVpMQk5raFRVSnpaQmlmemVySUw3NA?oc=5",
+        "date": "12/21 09:02"
       },
       {
         "type": "positive",
