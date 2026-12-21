@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T20:54:56.307912+00:00",
+  "updatedAt": "2026-12-21T00:01:21.314711+00:00",
   "market": {
     "cards": [
       {
@@ -29,8 +29,8 @@
       },
       {
         "name": "원달러환율",
-        "value": 1344.36,
-        "change": 0.42
+        "value": 1342.78,
+        "change": 0.3
       },
       {
         "name": "KOSPI",
@@ -674,7 +674,7 @@
               1340.89,
               1353.2,
               1338.8,
-              1344.36
+              1342.78
             ]
           }
         ]
@@ -682,7 +682,6 @@
       {
         "name": "한국 시장",
         "labels": [
-          "09/18",
           "09/21",
           "09/22",
           "09/23",
@@ -749,7 +748,6 @@
           {
             "name": "KOSPI",
             "data": [
-              6894.23,
               7007.72,
               7017.91,
               7080.92,
@@ -816,7 +814,6 @@
           {
             "name": "KOSDAQ",
             "data": [
-              827.12,
               836.27,
               834.38,
               844.48,
@@ -924,36 +921,6 @@
         "date": "12/19 10:02"
       }
     ],
-    "AVGO": [
-      {
-        "type": "neutral",
-        "title": "Not Nvidia. Not Alphabet. This Is the AI Stock I'd Buy With $5,000 Before 2027.",
-        "publisher": "The Motley Fool",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcW9OeFZaS3Fjcy11di1lbWxCRmtZYnJoTWRKemRUMGtSY1FxbjAyLTVocnFPTUQwTDJNNkpoZk96Tzh6QkFzMjYtQ2ljbmtHak5fQ2hYeFdDTmJWN3VMbzlDSllqbEpROXFobzc2RVcxRUVBbm1ReWpudU9RZmxjN0dlZU4xNVNEaUVjNTcyNTJHTm5sUlNIMnN6bzBRZlVCTG9ZcVZMQk50elRwSXkxck80SQ?oc=5",
-        "date": "12/18 18:06"
-      },
-      {
-        "type": "negative",
-        "title": "If You Buy Broadcom (AVGO) Stock Below $400 Per Share, Could It Make You a Millionaire?",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMDNJcWVlYndYaWJELU82N254VWcyRXBScUlfSmRaVi1ZUzN4bmM1MGpjZFR3ZHM3UFpZbmd0NUVjUU9IaGV6cnFnamIzdFNMaGt5WUhpMmVWTEFQYURDMTJvX3YyWU90QUxJNWJLUndwRjFfdlRwazdocG1iQXNVcjBjM3J0ZUczWnNob2hjMXhjSUxXRElVdjdR?oc=5",
-        "date": "12/18 06:20"
-      },
-      {
-        "type": "positive",
-        "title": "Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report?",
-        "publisher": "The Motley Fool",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVXh4ZzFLRGRhTWc3TWpHd2VKVndwYzI5d1lxLUdYOGpYSWIydDBHS2Y2WHctU3lPR0NmZmpnN2xKZXJMdnpFN2piYW04eEFNZ0FFdXFuaHg2aW4yQUJzQU5xekZrb244SXo0RTUwYzVlTU13a3laVFZWN3F3eWFSVWtRZzhGR1NfbXVXTE4wdXQ4QjlzYmFIbWNtaGtRVkkydnVWc08tbjBHX3JCNFl0djFuODRMZHc?oc=5",
-        "date": "12/19 08:17"
-      },
-      {
-        "type": "positive",
-        "title": "Broadcom: Why Wall Street Is Still Too Cautious (Rating Upgrade)",
-        "publisher": "Seeking Alpha",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNC1BU0luLTZLMnlpc2JOd252Y1JlR1VQUUFNM254YzV2R1JtSGJESkdSellGUU9vdjFOaGltQzlJZFcxeW1SUUlHalFkWUNiYWg4TVQybmFxQXQ5SlRSTnJuQV9MZDJ5MDR6UGM2MkJnOTNhdUtnSG5vVFNmQk0zYWpOcG90aWs?oc=5",
-        "date": "12/19 00:09"
-      }
-    ],
     "BE": [
       {
         "type": "positive",
@@ -963,18 +930,18 @@
         "date": "12/18 04:50"
       },
       {
+        "type": "positive",
+        "title": "Why Did Bloom Energy Stock Jump Again?",
+        "publisher": "Trefis",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLVN5Nl8wUExNaEdsRTA4MVlnVG5ycUJGQnZseVppTkZLUkNVSFJUcjFBR1BEMVVNMEdPdTNEbjZEYmN4Ym11WFM4VG9CV3czYzVGLU1aWnhsRzNqR0pjRkkyN1Q2VXNYZUVjMXpib3Zadnh2VVJVQUdrNGpHSlBLRjdpdnlBWEhjUkpDbG9XMXJYQ2VnT3V3b1lwdEo?oc=5",
+        "date": "12/19 00:47"
+      },
+      {
         "type": "neutral",
         "title": "Bloom Energy (BE) Shares Just Moved, So What Is Going On?",
         "publisher": "Yahoo Finance",
         "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc080cWhHczRBNjl4a3RIeGRHZjFOYzJLY0RRd2lTeWd3NTFSRTZsMHhmcmgxaHdqRzhQdzVWZXB4ckVvU1hWMXc1cFNZclF2VzdMbk9HSjNkNXBXY0JPa2RtNW9lcmxRa1hZQjgzWjRIaDZpanRqUkR1d1UwTjFSTmZ4VXRJaXladTFUUERKT2tOUkI5QzJOWDZZWQ?oc=5",
         "date": "12/18 23:07"
-      },
-      {
-        "type": "negative",
-        "title": "Should You Buy BE Stock After Its Drop?",
-        "publisher": "Trefis",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWWhhZk9VUHpDQTdjaTJmV19zUllYS0xYN3VWd0t1NTJZS3o3TmxMU0N3aUg3UHRlZ2Q4ZGdzMUJIUVlRWVRJWTEtYXZvNEd2TXhfYko1cjRrWG82TkxlMm9Fc3dHMkJPamJFUXhkN0ZUWHhkbmNSTWY1NUJOMGhjMHFUNTdzQ0wzNS00SjI2a1hvTGkxWVJpVjdDdFBlZw?oc=5",
-        "date": "12/14 17:35"
       },
       {
         "type": "neutral",
@@ -993,55 +960,25 @@
         "date": "12/20 01:00"
       },
       {
-        "type": "positive",
-        "title": "Why Alphabet Stock Is Rallying Off a 52-Week Low Today",
-        "publisher": "Barron's",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ec3BzWkl3TVNRN1gtbkI0c2FMbnFyVHpRS2Etemh2MlVTMFY2THZWWU0ySy0wa1dvbV8zcnBfU0pSeDZ6cW9qeXBXQ3MyaHlTeVl6S0FiVlJseTQ4X3VIc2g0ajVELTdWTGpVOV9wU2xVYUpaTWJoVw?oc=5",
-        "date": "12/18 03:29"
-      },
-      {
-        "type": "positive",
-        "title": "Alphabet Stock Is 30% Off Its High Near Its Cheapest P/E in a Decade. Buy the Dip?",
-        "publisher": "24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSkpEWnlLN3hHNk40V1cyakg3dC16MENwQUxzZ2FjSEZMZko5VHZJVjFCSF95cl9Ed3l0YmFNZGtUdy1CbVNkTktOWDhYdmVFM2RaczFFMU45QUY5MWVlT3UwMlR6SWZZSXh1dFUxdDZvOHhKQVpqQzZyMXZXbnJKMXVQVndNUDlXMHpheExaN0RsVnl4Qk9VUFRyYXFEWmk4eG1SQXN5UnRnLXBWNUZSbE1ad3YwYS1KOXR5aV9qOFA?oc=5",
-        "date": "12/19 21:47"
-      },
-      {
         "type": "neutral",
         "title": "Alphabet Stock: What Is Behind Thursday’s Move?",
         "publisher": "Trefis",
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQzBLQVJyYmFQc3FaX2FscW5YbzBMaTNTSWwxMHh3MXIxZWE5cVgybWEwWDBERS1QNVpqczhtUHA2UjNVbGZUQTR3RXNpc1JmVE1vTEk3QmIzSHY3OGVaampDV05XaFd2azhrOHlLeUR3SHVGd2RmZGFMalltWkdDcksyVFRzTDRNRWNweWlhMWlibVhDbk1TQlVKZ2ppY2FxbVJxbXJhRFhFaTg?oc=5",
         "date": "12/19 01:10"
-      }
-    ],
-    "LLY": [
-      {
-        "type": "neutral",
-        "title": "Eli Lilly & Co. (LLY) Stock Price and Data",
-        "publisher": "Business Insider",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBseldxR3dPM2NhVGR4WXg4SF9uTlVlTUhiTkREcWFjNlY1VXVDa0V4Z3JUTzhBWmN1LXBmTTh5LXhrZmhCSS1pNW0wcGQ5SGRHb0gwTnJCRlA1YUlGV1pUTjNraHdQaG8?oc=5",
-        "date": "12/19 10:14"
       },
       {
-        "type": "negative",
-        "title": "Eli Lilly (LLY) Stock Declines While Market Improves: Some Information for Investors",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZjFrVnl1UzlfMXl2ZEM2WFc5V0I4VG9LT2xrdHZNdWtVMnRRdmluY05QZ18zWkZpLWg5RjVzREEwRkFDYWFKQ2ZMa3g4TjZfeFU1MjZsZFVRaUo0enBsalkwYUREMEJzN1lVVlZjS2lfLUpDQ3ZiOXRwSkxMZGpKZEhKVXI3dG41MlNURHczYkl4YTB5RHppeA?oc=5",
-        "date": "12/17 06:45"
+        "type": "neutral",
+        "title": "Alphabet Stock Is Lagging, But Its AI Machine May Be Built to Win",
+        "publisher": "MarketBeat",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOHJZUlI4cF9EOEdhOVV6VmxzR1E4NHlaZkJKQ1hROFZKTjRmUVdqdUxRbEM0cVdRZjdROGlrSk9wYmRBSHplZWxvdkpaTzJMWXVhUkVJT0EwMU5kSW1kRHpTWkJ1T2N4UXVzRXlNUVJaZ0dtYzlHczg0WkVabUFoODU4YTRuNVRBWml4b19maUJxbUFxMEV2ekl3V2lwS2w1QW80?oc=5",
+        "date": "12/20 22:53"
       },
       {
         "type": "positive",
-        "title": "Eli Lilly and Company (LLY) Innovation Day: Incretin Pipeline, Manufacturing Expansion and Growth Strategy - Slideshow",
-        "publisher": "Seeking Alpha",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdGtqZm5oLVZBc25ZNjZDanlBbXdiZDVUTVVXWTgzc2k5MXNGU3BVWHhwdzNCTlJSdzBnRUxPNkdCa1lVNXhqVTRnSENKSGFkZHd2Z2k1SU40NUUzWlROLTZyajk1U3dsbW9vWnNTbUFLQ2NodXlPa0pLbFNwa0Y3LXhtWnVlcmRrRFRrSU1wRHlMbldjOE96dkJRVXNkU0w2R3pzajZSNnBXYnRNSDV4QjJibE1oTEh3WG5KRUt4aWY4WUdncWFGWVpjR182TGM?oc=5",
-        "date": "12/20 08:10"
-      },
-      {
-        "type": "neutral",
-        "title": "Eli Lilly Just Announced a $30 Billion Buyback and a Dividend Increase. Don’t Rush to Buy LLY Stock, Though.",
-        "publisher": "Barchart.com",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOGU4Qi1JdzdvQXIyaU9jNkpONTdxcVlZdzJVckM5bi1PdDN0QmJ0ZmJKeTFMb0sxeUpkMkR4SE1WcG0tQUQtdnBwdjVLNHhLcEJ2N3NNcVFuX3VKWlJhYkxEaHVnb2tFWHZMYXNEdGNNR0FtbkxCZDcxY1pKeUpHRlRxdFExZ0hjN1BwWjBPQlF1SmcwYVB5RHJKYmFBc2JhRXFkQTF0ck1KRm9adWJ1VkFuczRoOUJzN3dOb0xkODJkQzJkbGI5QzBrZlFxREltbjhsWFNUdW1uUVlwRXJLdg?oc=5",
-        "date": "12/15 09:30"
+        "title": "Alphabet's Bullish Reversal Lends Itself To This Kind Of Trade",
+        "publisher": "Investor's Business Daily",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRDRpcW1mZzFJTVRSM3FUcHN3LXVqZ29QMmswRG1DaDNyZkstZ3BwdFctTGN3OWhiRkV2dE9ZMmtOOXVpeXJ5dHVjUWIxQzJyaEF2UlhZMjF3SDNqVkFVN1gwbm9Eakk4RUk4Ynp3dS1WZUZteEd0T3otTDVaRGJTM2doOC1PSXdXeTB0QXlFRXJfT2tzYTJkQUJHMA?oc=5",
+        "date": "12/18 02:02"
       }
     ],
     "QCOM": [
