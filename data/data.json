@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:24:11.558407+00:00",
+  "updatedAt": "2026-12-26T01:26:28.338136+00:00",
   "market": {
     "cards": [
       {
@@ -29,8 +29,8 @@
       },
       {
         "name": "원달러환율",
-        "value": 1332.81,
-        "change": -0.26
+        "value": 1336.25,
+        "change": -0.01
       },
       {
         "name": "KOSPI",
@@ -607,7 +607,6 @@
           {
             "name": "원달러환율",
             "data": [
-              1367.36,
               1354.51,
               1359.56,
               1350.5,
@@ -671,8 +670,7 @@
               1342.4,
               1331.51,
               1336.33,
-              1336.25,
-              1332.81
+              1336.25
             ]
           }
         ]
@@ -901,11 +899,11 @@
         "date": "12/24 07:12"
       },
       {
-        "type": "positive",
-        "title": "Jim Cramer Called Anthropic 'One of the Top Stocks You Consider for Your Kids.' Today It's Climbing 3% and Is Up 80% in a Month",
+        "type": "negative",
+        "title": "Anthropic Stock Is Down 11% in 2 Days, and Michael Burry Says a Short \"Is Getting Close\"",
         "publisher": "24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaGg5cGRoMWZjSlRfeXBZSjB3OVpQamNKNTQ2bGNaaEpIOXdtUmJEd2NlUEdrdnN1RkdSRllDVkpMaERlU0RmQlJtYkg4enlZM0pmWGVWNTF6MXl5eVVaZjJLb2YwMXVzRkFOeER2NFVCVzlqcjNOSEhnRXlkNVdtdmVuS3poMjJQOVNYeTg5eE5xVXRwT0FUTEhvdkRCaXpjYm11X09nYnlhdi1JSWZNZGc0UlZLWVcwUjRrZXBYMlRWRzQxSHM3djNEbDBoS19hTFVTVUxnMExNeFVIa1BuRW4zeWhMamFDcXhua0ZITktZVmE2MjF5NA?oc=5",
-        "date": "12/24 23:52"
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMEwwSklfVjVtbzA3akFVTDBvSlhJV2dmNVozdzh3MWVvX29veGl4UkJIdUgtMWtmOW0ybDFMWWZ0WVNCNEN0NGgzcUVmZ2hNRVlwYngyMzMwTG1JQW5Ga05HaDlTSU12V0J5SUNnOXd6RXRYNjhGa0NjUWxOc1BnWUJndi1MT1BWVGVvZS0ySUZGeUlOY0thNUFXUWE3eUNDUnIwNVQ3SmNPeW5KeHJPWHJxTEZZVDMtY3dPQjcxZThWVTN2U19r?oc=5",
+        "date": "12/23 23:22"
       },
       {
         "type": "negative",
@@ -915,34 +913,27 @@
         "date": "12/23 00:30"
       },
       {
-        "type": "negative",
-        "title": "Anthropic Stock Is Down 11% in 2 Days, and Michael Burry Says a Short “Is Getting Close”",
+        "type": "positive",
+        "title": "Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake",
         "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVk9tQVpxN1ZhdFJZVE8yZTBzOXl5WkJMWEZWSVh2YVZaMG5wVDdrTnpvaHFBSmIxRWtnci1FLXZBZHU4YnZIM1pCRGphWU5Ha1pvYlk2WUVOODd3SElIWFBRUGxDYjg5UG5IODUwV2JHVnhFQmpNR3ZoMUpiUGlpZ0lyb3c2bHpUM1JCaGtZeDRlY0U1?oc=5",
-        "date": "12/23 23:22"
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcUt0OWFCWXZaTU8wQ1NfM25PWklWVVgtYWNyQXRZRTRBVXhlbFVlU2RKd0JDN3ZzMlNaRG52WURCN1ZOU2NvdHd6Qm9QbVJXaElyRW1rckRhb3cxZlNFelFSVlZWV1dlakdWbmxDMEVtbTBQLWxYQm9jT0NheDFJWnJpYnVhYnFfU05tNlhqdmhUNF9CWDFiRw?oc=5",
+        "date": "12/25 07:10"
       }
     ],
     "AVGO": [
       {
         "type": "positive",
-        "title": "SPCX vs. AVGO: Erste Group Upgrades SpaceX and Broadcom to Buy. Which AI Stock Has More Upside?",
-        "publisher": "TipRanks",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUHFoNFlwOWxLaFdJLUJPMVg1ZENZM3Y2aXFlel9aSUt3YXFoY2pXRVJLcWIzYkEzVWtjdG5kanVlRzc5TkozXzlMZFVtOHVETTBpME0yWUNsM050NGJJeTJkZk9KRS1KZUk1VkpMbjF5eFQ4QnZIZGl6N2xoajQ3MU5nblh4bmhkT1NKWlFuSVpXZ3pqZmtob1p5NjdWWmcwYnNlSDRYd3RHNHFFY1pZZkMzWUJjXzlkNC0wOVFB?oc=5",
-        "date": "12/23 23:17"
-      },
-      {
-        "type": "neutral",
-        "title": "Buy Broadcom at $398: Why Michael Burry’s Value Math Matters More Than Today’s Multiple",
-        "publisher": "The Globe and Mail",
-        "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPaU91aWViX0ZERnhIWGVoX3JkeTY2bklXd2poZklCcl9xX1JPZHlaVl9PSGtmSElkQmNGeUtOcU5lN1NOTGVWQXp6ZUxIeC1ieDlId3JGMUdYazc4OWZzdEpDTDVuaE5adUFfNk16SDRqcUh0azl5XzdiUlF5QTJzdHV2WUZxRkxUMnZaXzB6NElzQ091S280LTRVV2VNS003cXpYTUJfOXd2bWlOYzFRd3IzTnRqUU1DWGVTV0tfQm1QRjEzTE12NmpRUnNXR2RTYm1JbDdhZ2tvb3ZRZ0tfVDdncG9qUlZIQmNROGx2dUFJUkwwTW40aC1qT2s?oc=5",
-        "date": "12/26 02:56"
-      },
-      {
-        "type": "neutral",
-        "title": "JPMorgan Says Broadcom Is a Top Semiconductor Pick for 2027. What This Means for AVGO Stock",
+        "title": "How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth",
         "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRlRWakFnOUE0RWIzTlNtZjFibVBneThYMUM1enJGWWptdEtuNkZQSG9YZEsyUDhkZ21BaFZ5SnRzNHN4ZW5zQVpNV25uUlgySndnRi1ISHNFR0kzR3dtUHhaSlBBdG9uaWdLVFlTQnBrYzZKTEt2UUlsSGhDYVVsaDZBWUM1MUNFMjdJbnR4eUFEZ2I1LUE0bWsxMG93WmVYRHhhYTg4TQ?oc=5",
-        "date": "12/25 02:42"
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM3lRQ0U4SFlrRWUzOU5KaGlDUG8tUHRiYkRuakRWNlhmLXd6eXhWNHh3emtUVl95QlhyT214ZFlybG5Jd2dPdXB1Z1JvQkx0Wm8zZDhYenlWZWhWQlJQdGR3T2Z0RzZ4UVVjcEhsWjhyNk9aV1pEMXVBSUp3WldZeUlreFd1Vm4zOU5zYlJ2S0dadjBqUy1iNmpQeGJYMWpo?oc=5",
+        "date": "12/26 08:09"
+      },
+      {
+        "type": "positive",
+        "title": "Should AI Chip Growth Require Action From Broadcom (AVGO) Investors?",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSV96UUpUbXlGejhkVzNlbnR4STh0MFFuQ1NlWm9Land4akRTQVFYNXdqZ2g1ZTBIbG55bkhBc0IyNUladS1US2hBa1dfRUVTdjZSN3YwYThIMUduSkFDcEYtdk9GUUtybG9SQ1NEUXQzZThHVEtVV2NUXzNWdDVMSEVGbGl2OHFnWXZzX01VNDZjOFpSRmZUbA?oc=5",
+        "date": "12/26 07:07"
       },
       {
         "type": "negative",
@@ -950,6 +941,13 @@
         "publisher": "Seeking Alpha",
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWExMVkY0ZjNXeU9tQjVIZnNUbzRBUzJUdUU4eEdfY0h6eGo1b0xPaGlqTlBrdzhhRFV5VGNVbTdRTmYzY284ZDhNem9sXzJjMFpNVXQ4aDRGLUhMSFBvdmR0c1RVTndVeDBzOXc5TkZPLUFBRUN2OUh5RFRoX2d2RmpaVVltQjlRMjR5RnV3WHNPZDQxdWk5clUtNTd5RFhoQ0c0MjR2VFpodHNQRlViNA?oc=5",
         "date": "12/25 23:00"
+      },
+      {
+        "type": "neutral",
+        "title": "JPMorgan Says Broadcom Is a Top Semiconductor Pick for 2027. What This Means for AVGO Stock",
+        "publisher": "Barchart.com",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbXNoOWdNOFpyd2RSTnRFV1E2eUF3d1VVOGlVNVFraHlfajBjNDQtd1d5U2Q0emNlRFZPUTFydGY0NXdQcmtUN0drSUhfTzFoN0lVdFBGUlpKeFlmR3gzZHBNNHlXUWFOVkRSek9PX01tYTY5dy1mci1sa1MxNEo3d2U0NTVKZnpaWGJsUXpzNURzSmpXQ2NleDNOTXpGSnczOUdQM0NhMWpiY21XQmNUS1hiYkF6NzU5a3lkTDBTMWdTT0ZwNElUSEptakN0cmM?oc=5",
+        "date": "12/25 02:42"
       }
     ],
     "BE": [
@@ -975,11 +973,11 @@
         "date": "12/22 05:30"
       },
       {
-        "type": "positive",
-        "title": "Bloom Energy Accounting Chief Maciej Kurzymski Sold $1.5 Million of BE Stock Last Week. Today It’s Sliding 3%, but Still Up 135% This Year",
-        "publisher": "The Globe and Mail",
-        "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQSjZTQnByYnhVMHl3WkNTRmw0bW5aOTJQNXBwT19aNE9VZFNSWEZVTWRjT2pTTkJveVN1NGl5NWtvaTAtYUJhYVNWb2kzNXRDQ1FOSkEyMHNUeldwTFBQemNnWXJabGxxbVUwakl0SVhfdXA4Zk5aRDl4WHMwZHBTQTgzZWFRdmZyXzl3WTR2SkpHZHcyREZWVFBSN092c0VuWnlCc083My1EUXlESkFNNnN6dWVoU2FlMXVyZE54Z2lXc1pKUFBNZDJQQzVsYkt0UnpCSTRIay1QWHhHLUFVcjRtQm00c09BcS1Nc25faEs1bkQxcExCQVlfMEdmbFF5UDgzbXdHQ0xMN08yN3JWd3psYk1NZmlvVFBVMjg2VVp2U3JWbWN2SElwYXRhSGRWSE5TVVBPVFFYUWJI?oc=5",
-        "date": "12/23 07:39"
+        "type": "neutral",
+        "title": "Bloom Energy(BE) Stock Price Today | Quotes & News",
+        "publisher": "Moomoo",
+        "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNRVpmU2RGV0J5eUxnenhyRzI5ZWgxNXFOTzlnWEFLei1UanlBeXFpV0todG16YlVpU1RoSHktT3c2LVpacU5TeGlVekZqYl9hQ0U5b3VuaHJjTnoxZ2xWZWZMMFRZWHFRWG9KU3gxSmtMbUl2ZEExVDJnejhfeFhEanhHNUo4Z09HMWRTQWNfTHJZdjZSVHNfYW5LZ19JMHVqajNuaDVfd1pyZ01RemstOWZGYnpydWxlQjB1WWZHc2FtLXVzcUs4eXJFZnBLSHVoRlpDVGJwUjNBRkJJWEZ2NUhpY190YWpkWHpwNTFqdmZ6NU1MWENlRkNUbGFtRVJoQzVQejk4anFpZXh5M3hQdlYwQVFMTGd0THM1TTNPcE0?oc=5",
+        "date": "12/24 02:00"
       }
     ],
     "GOOGL": [
@@ -1005,20 +1003,20 @@
         "date": "12/23 18:18"
       },
       {
-        "type": "neutral",
-        "title": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In",
-        "publisher": "The Globe and Mail",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMGs5QVB3cW5Lc001V2tlTnRBMWZBSzE4Mko4cGQ2eG54NFMwNm1oMkdLS1VLcHhzQ25uUkFWbm1WTmlkOXJlOEY0eHNQUTVkeE5Jc0gyRmpzenRfaGtXbDlhMVAzTlFTcXFyVmFXTDFMNkZHUVhPazlUaW8xSHJkWGFiTU5OOG5DWWlsYXJnbzAtSFZOS1E4U0hxN2xIeV9vVHZsOGJ6Y3FWYUE4cnJUUHFzc01tTFQxUm9sYnRUNzg2Ym9BNXBVVk81MnJYT1dWdFVUdUFJbmZRc0VLZGs1S1FsVl9vM1FrS29nX0wyVkdGd3Aw?oc=5",
-        "date": "12/25 23:29"
+        "type": "negative",
+        "title": "How to Play Google Stock at New 52-Week Lows",
+        "publisher": "Barchart.com",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVlY2djhoWER2eE1YMGNpcXlJZllVZkJfZHp4OGx4Ym9BWlF0bmpkLU5JN0M1bnRkU1l0TXFZQ0lvVXItTlNiOXdKeUh4QXJjbjZ5RVdVRlN3aTZfWllMS0ZpUE9JQVRPUVNsWW56ei12b3ZiZmhuc20wTDV1QWpxamFzSlozVmIzU3BZZ0p2Z1pmZw?oc=5",
+        "date": "12/24 02:48"
       }
     ],
     "LLY": [
       {
-        "type": "neutral",
-        "title": "Here is What to Know Beyond Why Eli Lilly and Company (LLY) is a Trending Stock",
+        "type": "positive",
+        "title": "What Eli Lilly (LLY) Bulls Got Right",
         "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON1RRMXF1TEN5SHNud2t3NVdNNVdDS1JiTmFiNDExRW1KeEtaandvZnR0SUljMERkYjNMejVDLXFBcEd1cmlLLTBySnMta3RIU0c0M19BQ3RlYTUzMFRsZkhLZU9uZkZoeWdybk53Yk40bFJuQmQ3SVB2eXd6Y3BhYWRWVHpSckRyNXlvUUJRU2R5V1Fy?oc=5",
-        "date": "12/23 22:00"
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSkoyZDJuTjRMOGhkNWw0enVnVXFNb2VualE0M0oyZV9GTjhaUG5takxtQVdmTlRzcnJoTVhZNmIycW1BVHhCV21mak9HaHN4NWRGUF9HSUEyQlBEMURtZk1wWGR6SWM1NDMyX0RtSkQ5TXpZeERfUmdQTklIREx5SDM4X01NRWpWcy0zYW4xbWRFdw?oc=5",
+        "date": "12/26 06:07"
       },
       {
         "type": "neutral",
@@ -1090,9 +1088,9 @@
       {
         "type": "neutral",
         "title": "Vertiv Holdings Co. (VRT) Is a Trending Stock: Facts to Know Before Betting on It",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHhDbUo4VU9TYVBEbDNUNkhOTnhuQk8yeGhBMTZ3VlI0aF9vR2RENk1YQUkzcl9MYndmRDNTODc4RUxQQ0tKS1lGWnRIQ2NyZXZERjRueWM5NXREUUtiVmJiYVJPYjVRaG80Z1Q5M2xHazVFck52NFNXcnl4R1pnUFJHU1pYREV2em1KaFdDNk9Dd254WTIyVlpYUlI?oc=5",
-        "date": "12/22 22:00"
+        "publisher": "NewsBreak: Local News & Alerts",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQaDVrei0wcTMyVGlzelBZYjNjNHhXdEEwSU91R0hoUFN5TjV2czIyVWdPcGV1dklfVUJFVjBwWUZvLVdyZks1Sy03YlprQWhFeUlDWl9yX0lOdUN0djZZUGNmblBNMnNlZUxNLTF0MnlWOHJEb0ZUenZsQ0M4T2hrNUZHd0xhbllBd1EzdEM4RGxGOXU1SXVxci1yMTNLYmJKUXZEYUxsaUxGa1Q2aVBCWTRVUTMtMlVxYl9VdUliV094aC1JN3NCNnA3czZxanlFRTZYTlk5Z2h2NWNqcTZJZmpZTEZPV3RY?oc=5",
+        "date": "12/23 02:20"
       },
       {
         "type": "neutral",
