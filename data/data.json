@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T01:26:28.338136+00:00",
+  "updatedAt": "2026-12-26T07:32:21.365045+00:00",
   "market": {
     "cards": [
       {
@@ -29,8 +29,8 @@
       },
       {
         "name": "원달러환율",
-        "value": 1336.25,
-        "change": -0.01
+        "value": 1332.78,
+        "change": -0.26
       },
       {
         "name": "KOSPI",
@@ -670,7 +670,8 @@
               1342.4,
               1331.51,
               1336.33,
-              1336.25
+              1336.25,
+              1332.78
             ]
           }
         ]
@@ -892,6 +893,13 @@
   "news": {
     "ANT": [
       {
+        "type": "neutral",
+        "title": "Why 2027 Could Be a Game-Changing Year for Anthropic Stock",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbjBtSzZrcm43ZzY2SzFGMm90TlZOSUw2TjVjZWdxckZYVmhaQW1EejhyZGs0Z0NwWERKb0paNzRUdUJwekpkTEo1eFJOU1JYWkRScE1lbE45bmhtOXgzVHp1WGNTVEc0WWNhTkNGMmFmQm93YV9BenJsLXZCMW9ESEpOZ0tsSm5YaGxLMGZsUFpkSW5KeDIw?oc=5",
+        "date": "12/26 03:00"
+      },
+      {
         "type": "positive",
         "title": "Why Anthropic Stock Surged Today",
         "publisher": "The Motley Fool",
@@ -906,34 +914,20 @@
         "date": "12/23 23:22"
       },
       {
-        "type": "negative",
-        "title": "Anthropic Doesn't Sell Chips. Why Is the Stock Falling With Nvidia, Broadcom?",
-        "publisher": "TradingView",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQjZvNDZOMy05MnpBY3BkdGFBdmdTOW9XZ2FtSnFyTTkxY08tdGd4dEpQY3d2WTQzeUVKclJVOGdPVXQwMVFfRGdzQzFYTDlFdlZoVVFqaVNBd0ZtMGZVRXVZWVpmN1VBZnM0d04yN29XRTVrQXIwazlWd2FsRG9tYS11cTBKLW1ZdFJ4UEhwTXhfZXItMnNlRXpjS1ZuS2FvMDBZd3Y4Z2k2MHNOdVRoazNUVjZqQi1WNldIZ0pDaXQ3OUhleGM2ZVdPcFZWdw?oc=5",
-        "date": "12/23 00:30"
-      },
-      {
         "type": "positive",
-        "title": "Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcUt0OWFCWXZaTU8wQ1NfM25PWklWVVgtYWNyQXRZRTRBVXhlbFVlU2RKd0JDN3ZzMlNaRG52WURCN1ZOU2NvdHd6Qm9QbVJXaElyRW1rckRhb3cxZlNFelFSVlZWV1dlakdWbmxDMEVtbTBQLWxYQm9jT0NheDFJWnJpYnVhYnFfU05tNlhqdmhUNF9CWDFiRw?oc=5",
-        "date": "12/25 07:10"
+        "title": "ANT Stock Forecast: Anthropic Shares Slip 8% Despite AI Updates",
+        "publisher": "TipRanks",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNDNqVkVqN1BhMkVaVHZWWlRYQmhiaUhSajBxVlBndGhiUWVFOG1EZGtqbTBLaXRtUlZBdjRYR1I5Q1NrUDVpY3VPNmx5V3JvM2pZa0lzNlgwUmNBZjM3Nm1MUDNGdjUyOWhnXzRPbHBHY1pvbGU0WVNFdVJYbWowOTM1M3pwVDBLVW11QlRrX3RXZlV3Q2c?oc=5",
+        "date": "12/23 03:52"
       }
     ],
     "AVGO": [
       {
         "type": "positive",
-        "title": "How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM3lRQ0U4SFlrRWUzOU5KaGlDUG8tUHRiYkRuakRWNlhmLXd6eXhWNHh3emtUVl95QlhyT214ZFlybG5Jd2dPdXB1Z1JvQkx0Wm8zZDhYenlWZWhWQlJQdGR3T2Z0RzZ4UVVjcEhsWjhyNk9aV1pEMXVBSUp3WldZeUlreFd1Vm4zOU5zYlJ2S0dadjBqUy1iNmpQeGJYMWpo?oc=5",
-        "date": "12/26 08:09"
-      },
-      {
-        "type": "positive",
-        "title": "Should AI Chip Growth Require Action From Broadcom (AVGO) Investors?",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSV96UUpUbXlGejhkVzNlbnR4STh0MFFuQ1NlWm9Land4akRTQVFYNXdqZ2g1ZTBIbG55bkhBc0IyNUladS1US2hBa1dfRUVTdjZSN3YwYThIMUduSkFDcEYtdk9GUUtybG9SQ1NEUXQzZThHVEtVV2NUXzNWdDVMSEVGbGl2OHFnWXZzX01VNDZjOFpSRmZUbA?oc=5",
-        "date": "12/26 07:07"
+        "title": "SPCX vs. AVGO: Erste Group Upgrades SpaceX and Broadcom to Buy. Which AI Stock Has More Upside?",
+        "publisher": "TipRanks",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUHFoNFlwOWxLaFdJLUJPMVg1ZENZM3Y2aXFlel9aSUt3YXFoY2pXRVJLcWIzYkEzVWtjdG5kanVlRzc5TkozXzlMZFVtOHVETTBpME0yWUNsM050NGJJeTJkZk9KRS1KZUk1VkpMbjF5eFQ4QnZIZGl6N2xoajQ3MU5nblh4bmhkT1NKWlFuSVpXZ3pqZmtob1p5NjdWWmcwYnNlSDRYd3RHNHFFY1pZZkMzWUJjXzlkNC0wOVFB?oc=5",
+        "date": "12/23 23:17"
       },
       {
         "type": "negative",
@@ -941,6 +935,13 @@
         "publisher": "Seeking Alpha",
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWExMVkY0ZjNXeU9tQjVIZnNUbzRBUzJUdUU4eEdfY0h6eGo1b0xPaGlqTlBrdzhhRFV5VGNVbTdRTmYzY284ZDhNem9sXzJjMFpNVXQ4aDRGLUhMSFBvdmR0c1RVTndVeDBzOXc5TkZPLUFBRUN2OUh5RFRoX2d2RmpaVVltQjlRMjR5RnV3WHNPZDQxdWk5clUtNTd5RFhoQ0c0MjR2VFpodHNQRlViNA?oc=5",
         "date": "12/25 23:00"
+      },
+      {
+        "type": "neutral",
+        "title": "Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSURVbHZ5QjhnM2c3TVNVZUR0RkRpV0J6UmEteDQ0QnFMcmY4aG4wN3BuWm9YVXhhVXJrUFJQUUhsdFIxY040TDlJTzFBRHduYVdOTS1Jd2JxSnotZGx6ZkZaTW9kUm44Z01xZEI5VnA2d09WaG16eG1FdDVQSE84U1E2RENGRk5PbF9YYTVvV1VVRVZKc2lISEttQTlsQQ?oc=5",
+        "date": "12/24 06:51"
       },
       {
         "type": "neutral",
@@ -989,18 +990,18 @@
         "date": "12/25 04:13"
       },
       {
+        "type": "positive",
+        "title": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
+        "publisher": "The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcVFaUUJ0UlBBc0pPUnV0bS1FMGRZdnkxcWtMOXlvOUk3NkxURXFja1FQXzVGbWVlZnhVNGk3T05rTUVBcUZEQUZwNlRSQ3lkck53eG1tci1CMDBacEg4MGs4Y3pJZGpPNmpTY2gxQ1ZsOEVGZHAxQ2c1U3hEcVB0TEw0M29QXzM4ZllkYnhtU0o5cW9xVFBOQ3Y5aE9OMTFQVUUtZVhCZTBCWmh0aGlTc1NNelAxZDBrUVN3ZFY1dHZyYU5IeFJxekQ0OE52UQ?oc=5",
+        "date": "12/26 14:24"
+      },
+      {
         "type": "neutral",
         "title": "Alphabet Inc. (GOOGL) Stock Forecasts",
         "publisher": "Yahoo Finance",
         "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaHBEWGJFZkdxV1A1MzBkMXRRNVFBOElITXlNaFlLZVo4dGZDYjJhRzY0RVJSTG9SbVY4OVFnWHFWdlR6eUhJdU4zeVpQWTJoa1Z4OVRLQ21QQThad2FZR0U2ZUwzN2xUd3RmekhRMzhvMzlqaG96eGl0aXFYRThDRUlaVmNLNlQ0WWlj?oc=5",
         "date": "12/24 12:23"
-      },
-      {
-        "type": "positive",
-        "title": "Alphabet: With Stock Down And Fair Value Up, I'm Back On Board With This Strategy (Rating Upgrade)",
-        "publisher": "Seeking Alpha",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX0Q2X1JNc0JXZGtSV0xiRXV5Und6VG54UmFYMGJlNHN1U2FQNWhLNTczVV9fSUhWMU1JMmdxenhwQUNPTVRTX3EzWmU2YTY0YVZSdTlvNVNlQVRoVTNXdnRkS3Y1R2Q1SjZVRlIzTTFHZUVoVFpaTXRMWmF5NVZETFBGNkJmVzR5Vndlc3F1VkZKTVhsTnc3dzFjaTRnN0NiVkJwR1pqOVlCWC1STjJPRWt6cDduY0s4VXU1VC1qSEY?oc=5",
-        "date": "12/23 18:18"
       },
       {
         "type": "negative",
@@ -1094,10 +1095,10 @@
       },
       {
         "type": "neutral",
-        "title": "FPS vs. VRT: Which AI Infrastructure Stock Has an Edge Right Now?",
-        "publisher": "Zacks Investment Research",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeVBsZnhHTjZ4V1gxYncyWlFfS1hGNDJlZnZZZkJtVGlpRG82cDJPSlRGd2FCZlhWdC13S0dCWVhtMllsZ2dBSUI2ekpTV3JKZGNyZDVFS0ZDLW5CTFlsM3ZWTUF0VUtXTmotU19KWVBZdXpMVExFVmdLVUE3MzMtcDJDZGljOXpMTldlYl9nUEwydGtNckdmZDgtWWtiUFcwdUcwRXZB?oc=5",
-        "date": "12/23 23:59"
+        "title": "What Matters Now For Vertiv Stock?",
+        "publisher": "Trefis",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa1prQWZrUkE3S1d3bElYMEFNbWFyZVN1S09Pd0dLMlpmUkFuU0czNkZsRkg1SnZneTRzNWpIbWx0Qk1HN29mRU9xQjkwWWdlZTJLTzVsRVdmaTVLelhnOEhwYWlCTjd0TjAyTV9mNnY5TTN0cGpZb3l1Ym1ONzRDWXNJVGphdU1lUnVhcUg1V0EtSWlJdnN2dg?oc=5",
+        "date": "12/23 22:29"
       }
     ]
   }
