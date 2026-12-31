@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:51:32.999991+00:00",
+  "updatedAt": "2026-12-31T04:19:40.268288+00:00",
   "market": {
     "cards": [
       {
@@ -14,7 +14,7 @@
       },
       {
         "name": "다우존스",
-        "value": 49962.51,
+        "value": 49962.5,
         "change": -0.98
       },
       {
@@ -29,18 +29,18 @@
       },
       {
         "name": "원달러환율",
-        "value": 1334.43,
-        "change": -0.2
+        "value": 1328.96,
+        "change": -0.12
       },
       {
         "name": "KOSPI",
-        "value": 5238.44,
-        "change": 1.93
+        "value": 5177.8,
+        "change": -1.16
       },
       {
         "name": "KOSDAQ",
-        "value": 761.8,
-        "change": 3.27
+        "value": 779.11,
+        "change": 2.27
       }
     ],
     "groups": [
@@ -317,7 +317,7 @@
               50539.15,
               50481.92,
               50455.94,
-              49962.51
+              49962.5
             ]
           }
         ]
@@ -669,7 +669,8 @@
               1336.25,
               1333.25,
               1337.14,
-              1334.43
+              1330.55,
+              1328.96
             ]
           }
         ]
@@ -738,7 +739,8 @@
           "12/23",
           "12/24",
           "12/28",
-          "12/29"
+          "12/29",
+          "12/30"
         ],
         "series": [
           {
@@ -805,7 +807,8 @@
               5223.44,
               5246.43,
               5139.09,
-              5238.44
+              5238.44,
+              5177.8
             ]
           },
           {
@@ -872,7 +875,8 @@
               740.53,
               737.23,
               737.7,
-              761.8
+              761.8,
+              779.11
             ]
           }
         ]
@@ -899,14 +903,14 @@
       },
       {
         "type": "positive",
-        "title": "ANT Stock Forecast: Anthropic Shares Rally as Elon Musk Comments on AI Use at Tesla and SpaceX",
+        "title": "Anthropic Stock (ANT) Holds Up as Angry Claude Users Reportedly Cancel Subscriptions over Hidden Device Check",
         "publisher": "TipRanks",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZDBlNjVpZ0lueHBkUDBoOVFhOFRRZFRBMFdOd1R4Y2FsellFYTJMcWhMQTN5T0U1d3FKdlpLRkJBTE8wSElIeW1OaktQWVA5OWpXeHIwMl9WdV9vU3BtYWZHck45XzdtSnB5dzNSdEZLRFVjUHM1Qk1sTk16TFdsZXNheWItek5wd003bHlEZTFsODJMRHcxUW5xUzBya0NDVmxWYWI1ZjhhLXlRSFN4b25zSW1EdVJUTFhZRjBVN18?oc=5",
-        "date": "12/31 04:23"
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONy1rOFJ1dy1udENfNzQtdV9fY2g3Rk5keUplMDlGZTl5STY5N3NJQldFSlN0N1o0QTlfRHFRLThQUjluaE82aWpNbVdrcXVUYm1Rd0tyTUFCaXNGMWV0RHczT2Y5aG5HZ0pOdDFQOW11bnJqSm5PeG1wSy15NWZzaHJfVTl3UDJQUHJoOEZDcEFxbzR1d1k0RU54ZUdnU0owcXZkdVdGbEJPcXRNdm1XcVlTVVdkbldZNEdETjQxU3RaMmFB?oc=5",
+        "date": "12/31 01:54"
       },
       {
-        "type": "positive",
-        "title": "Amazon Stock Looks Set to Soar in 2027. How Anthropic’s Earnings Could Be an Issue.",
+        "type": "negative",
+        "title": "How Anthropic’s Earnings Could Be an Issue for Amazon Stock",
         "publisher": "Barron's",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOVBXaTNmTVF5S3l5dXZOUjVPdmVQTmoxSnFHSHR3d2lEVmxjd3VtUlRGYUJXdkdTTWJxTEJLRms1bWFERzNNMHpyMlp2TjZiUktBcTc5bDRra1FJbXhYS0hOUk5BajM1bDBpUmRBRWNhUVVKUWtTMFl5NlJFODBYdkFDaEZ5VU0?oc=5",
         "date": "12/31 01:03"
@@ -921,11 +925,18 @@
     ],
     "AVGO": [
       {
+        "type": "positive",
+        "title": "Broadcom (AVGO) and Oracle (ORCL) Stocks Rise amid Reports of a $15.7B Chip Deal",
+        "publisher": "TipRanks",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa204eTU5OXFoNTNhdkprd3VFWDdzOG5KOFBOM0Z5ZzJpM3Zad25QNjlMZ1dCSDV4ZWxyS0QzZlhhZFpOWkJHNDd4V2lQR2Rib2Y5Z1doWDNKWmM4eWQtamo5TDBmYVBSczJ6TkFMeU9BQVZJSmxzYnU3bVM2eWw5YV9TZmZqOFF3NFc2Smh5eV9fWHpSd1hrT0xraVlYMFBUUU1FUTM2M1I?oc=5",
+        "date": "12/31 00:48"
+      },
+      {
         "type": "neutral",
-        "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
+        "title": "Michael Burry’s New Broadcom (AVGO) Bet Could Be Timely",
         "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeGw5VHdTSDZZcjdGQnhmUkJ3VjVoTkJkQzJWXzhPSEhMeENMM0RlYm03dW5ra2NRcl9ySmozaFUwQ09vZHR1NjRZekxqS2NveGhhT2pSWXFUMk0xYlRtdnc4Rno4cy1sakJQLUp2OWVjWEtuSHI4VWk3VGV6enBIcGlwQ0RBZGNySWFMemduQTdPU2hvZkFZNXFIcVMtWGN0T0I2N2E3cl92LUpoLTkxOTEyUXppNWtEcGVZMDBJa3Badm1iQlJsZ1BxNko?oc=5",
-        "date": "12/30 21:59"
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc29DZjdfZXZPM1lDSC1GYnU2dHFFWHc1aktWYWUtTjNZVk5YNmwxUFlORUdadnVYQ1hYeklZWXAzYnBiejRaLUVBdUZNOWNFdkU3VlNiZnF5ZHptRjdNbXVXdXYtd01iOHhaelhNQXIwbVNtNEI3VzVQVUpQMWR6dzFZMU1HXzkyRUZuOTdQUG9Sak9oVWpYLUV6Yw?oc=5",
+        "date": "12/30 04:47"
       },
       {
         "type": "neutral",
@@ -940,29 +951,22 @@
         "publisher": "24/7 Wall St.",
         "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQm14blVfRjNMMGxwRnBMSjQ2dFd5V3h3cEhuRERsU0NQc0RmbFloMkZCbWZqNkRRZHQtRWc1MG4wX2h0eDd6T3lMalVwaHVvSnlQNHVqREktaGJNcVh4LUtEVmtxV1lqRDNERUJZZjcyRDVJUDkybjRwZWZrN0p5VGRqTWpxQ3pGUXEtaENMYnN0WExDWDlRMVpDSm8xeVl5S1lGaC1xZHByRVhPc19nOWtOUnF6Q3B0TGhSYVJ5MGwxMmIxTDRyM3NfNDZaaXNlWFRGRUQtMnY3MkRSU0J2OTgxRXRDRnRoMVVHN2w0UTY4dw?oc=5",
         "date": "12/30 02:02"
-      },
-      {
-        "type": "positive",
-        "title": "Broadcom (AVGO) and Oracle (ORCL) Stocks Rise amid Reports of a $15.7B Chip Deal",
-        "publisher": "TipRanks",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa204eTU5OXFoNTNhdkprd3VFWDdzOG5KOFBOM0Z5ZzJpM3Zad25QNjlMZ1dCSDV4ZWxyS0QzZlhhZFpOWkJHNDd4V2lQR2Rib2Y5Z1doWDNKWmM4eWQtamo5TDBmYVBSczJ6TkFMeU9BQVZJSmxzYnU3bVM2eWw5YV9TZmZqOFF3NFc2Smh5eV9fWHpSd1hrT0xraVlYMFBUUU1FUTM2M1I?oc=5",
-        "date": "12/31 00:48"
       }
     ],
     "BE": [
-      {
-        "type": "positive",
-        "title": "Bloom Energy (BE) Stock Dips While Market Gains: Key Facts",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcFhxeGVDcU9qZlFzdng4UmpVaFh0TnJzcmx0M1VwM2x3WWVQZjJfU3NXX3d5ckpGakRfNnZSVEM5elQ3YktPUjlJeGwtcm9fTWhXX0FmUlhOdzRDV1ktMEFYX2pvRFVxUWh3eE05cjJzYTd3b3d0ODdCaXo2WUhPWFlTcjlaektDQjZDaFQyeDRNeWxlbWpUYVhR?oc=5",
-        "date": "12/25 07:00"
-      },
       {
         "type": "neutral",
         "title": "Attention Taxpayers: New IRS Rules May Deem Debt To Be Stock",
         "publisher": "Legal 500",
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQT1BqcllmamE3ZTFvZ3AwRnp1TFBhc3hjQWxyWGdXbzJGbDFweDJVM3ZPUGpiUEJuZElXR1RiZHQ1YTBGMzZqOGo4MzdVUzJFTHdyczBaZXhUNmxfZG1vYWxxZjBSMVlXcldEWmZJcHVTaFpadWxXT245T09ZbUNrcnMtck9SWkZtdTZ4aHlFM3NfMmpOTFBKRTZGODdzTGhGMTQxbGpLaTdVczE4eFhia2dBaHIxdw?oc=5",
         "date": "12/29 23:14"
+      },
+      {
+        "type": "positive",
+        "title": "Bloom Energy (BE) Stock Dips While Market Gains: Key Facts",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcFhxeGVDcU9qZlFzdng4UmpVaFh0TnJzcmx0M1VwM2x3WWVQZjJfU3NXX3d5ckpGakRfNnZSVEM5elQ3YktPUjlJeGwtcm9fTWhXX0FmUlhOdzRDV1ktMEFYX2pvRFVxUWh3eE05cjJzYTd3b3d0ODdCaXo2WUhPWFlTcjlaektDQjZDaFQyeDRNeWxlbWpUYVhR?oc=5",
+        "date": "12/25 07:00"
       },
       {
         "type": "positive",
@@ -982,17 +986,17 @@
     "GOOGL": [
       {
         "type": "neutral",
-        "title": "GOOGL Stock Alert: What to Know After a Hacker Stole Code from Gemini AI Models",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUy1INzlHUGNtcXZaMzRaZFgwQnZ5YThibnE5WXg1R0hJRnBySzBaZW1jZXQzb0JadndEWkk2UWFLS0VHWTR5dC1vX19iSmtCMnhaN1V0OUFVNTFOTzEyUEFEdTJEM3JtT0V2X2FhVndyU0JDYzlEakNXcWtwRGx2LUd4anFTcWVzSWdVZVAzWm1aQ0QzWFBMcQ?oc=5",
-        "date": "12/30 05:43"
-      },
-      {
-        "type": "neutral",
         "title": "One AI Stock to Buy in 2027 and Hold for Five Years",
         "publisher": "The Motley Fool",
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONnlnSFpjVmNHcWNvTEJsZ0ZaOHdvOTctVHMtd0tpQXhDYXF6RXNfQkRyeDNTSHZFejlTcmx6TlNfOE5YT3UyWlBPQkV6RW5Xb0hDNkd2cXF5UXp5SjBLejlzQ0tjUlY2Q0ZhRFhyZjR1N0N0OTdpMzNZOU9aMnpKVm9BRlotV0ItbjlJbHltcXBVcnRlUGV3Wm5n?oc=5",
         "date": "12/30 09:00"
+      },
+      {
+        "type": "neutral",
+        "title": "GOOGL Stock Alert: What to Know After a Hacker Stole Code from Gemini AI Models",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUy1INzlHUGNtcXZaMzRaZFgwQnZ5YThibnE5WXg1R0hJRnBySzBaZW1jZXQzb0JadndEWkk2UWFLS0VHWTR5dC1vX19iSmtCMnhaN1V0OUFVNTFOTzEyUEFEdTJEM3JtT0V2X2FhVndyU0JDYzlEakNXcWtwRGx2LUd4anFTcWVzSWdVZVAzWm1aQ0QzWFBMcQ?oc=5",
+        "date": "12/30 05:43"
       },
       {
         "type": "negative",
@@ -1041,20 +1045,6 @@
     ],
     "QCOM": [
       {
-        "type": "neutral",
-        "title": "Dear Qualcomm Stock Fans, Mark Your Calendars for January 1",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcUtvbDQ4Z3EwalFRdDBTbnprTGVRSjVaSkxiVmdwLWRVdTRrN196ZVVGTjdMUEp2dEMwQjVYejFJaVM0YzBKNG1fSEFzWE11YVBGSWtsbng0WEUzSGdmMmZ1dkY2U0xDdXpNMUFVZ0pxUnlWcW90OW1FdzFwNzM4VEppYzZ0clNHODh3VEpwYUVPLVFWcTBob2l3?oc=5",
-        "date": "12/30 04:31"
-      },
-      {
-        "type": "neutral",
-        "title": "Amazon Can Buy 25M Qualcomm (QCOM) Shares at $161.26",
-        "publisher": "FourWeekMBA",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc1ptdmt2NjE4bW1yTFBtUlZ3NTdXemRUOXlmXzI2N3pwZ2NMNy13eUo5Q2lfeHBHTHBua1N0NnUxR1ZkaEZWTWhMNGJ4aEZGWWRBQXJJTkY2Wno5N2xVV1JlSHlKbVV4QWdZeUs4cTJSOHR1SzY1MXBycGhoN2xxREpibDNzVFdfNmFTaGZqNA?oc=5",
-        "date": "12/30 02:45"
-      },
-      {
         "type": "negative",
         "title": "Qualcomm (QCOM) Suffers a Larger Drop Than the General Market: Key Insights",
         "publisher": "Yahoo Finance",
@@ -1063,13 +1053,34 @@
       },
       {
         "type": "neutral",
-        "title": "Qualcomm Owners Should Worry More About Phones Than Apple",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTG00SkROTjZLbkRGNTlXaWpKQ2ktb0R0MnF2bFlGQ3lzX3h4YUYwcXlTd2I3YlRFRzhtOTUxdnczYXhfZUZzdGtoZkdLQlBLbHhnUzFSMkxtYWFxV1ZRclBRZ0QtV0hjNzJxWWEyTGJ4S3dEQTlycVhmczRoZS0zcDZnYzMtSEdDU0hibzUteVFQTDB2TlZyUF9VTVRFcWc?oc=5",
-        "date": "12/28 23:00"
+        "title": "How Does Qualcomm Stock Do In A Market Crash?",
+        "publisher": "Trefis",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWk9VSGs0aHZuQjZ1OElnSzBIREhQVXY5T3FzY2xPTkl2VlYwX0R4Y1RxOS13amJwZ2xweXJwUUZHNWdwSFFrRmRnNHd2U2pSdDZ2Wk1NR1dhaUtlNjdfNndKUUg2QURkSmtiRlNwdk1VUnM0eThvODB0WGQ0YXhjdlhkeUEzMFhLQkZzYjAwaktoc2VxaUtMa2lYYjZ4QlhkNDFtWmlLSkU?oc=5",
+        "date": "12/30 21:45"
+      },
+      {
+        "type": "negative",
+        "title": "Qualcomm Stock Has a $5 Billion AI Goal to Offset Weaker Phones",
+        "publisher": "TradingView",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMVUxTVRqWTQxNUtuX255dXVpU2dQN3RTSHpfRW5RNk9jc0tlS2V4ejRoX3ZfUElCTno0REpqVXVXSXBLU3FKcnU0UkJyRjZzV2Eycmh1dTBFaEpXWEVUYVNQeGRhR2U4QjA1VW92X0ZqMTR6Y2trdlhIQnZoazk3QVdHQkNzYi0xV3RqZHVGbGJXaURqWTV1cHhiNHpoMkh3aExIb3VkLXd3SWVmN3VEUkFfdUpLT1BIQUg3Vmg5UQ?oc=5",
+        "date": "12/30 20:24"
+      },
+      {
+        "type": "negative",
+        "title": "Qualcomm (QCOM) Stock May Be 29% Undervalued On Fresh AI Export Risk",
+        "publisher": "Simply Wall St",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQmdJQ1lIMzI4UThabFRYM2RnREJzajFmVGgxRXN2c1BPN3J0aF9SdU5CekQzcGR6U2dubGlFRzE2ZlA3T3lnQ1VaS0N0X2pDX1JRTDVYWmhIekZORHBob2RQY2hRUFctaGI3NGhmRDhhV1FyRHNHd00tOHA5QmdTMmJiSVdzQWVxRlVIY3Vrdm5MQW1SdS1nNENOZEZjVkNkeVFhblpwMFMyTlpiWW1MWGNwYmVWSmt5bE1xbHVTY1I0cDNsdXNLS1AxYTFzd9IB0wFBVV95cUxNZ2tUN2ZWSGZxZGVhUEIwZG5kXzhIdGZEdm1TdGg0T1llN0hsSGdKVmoyZVduc0FSdDFtNmM1TmJ3UWtvdHBwUFBlZTI4OUZ3elg3SUZhaWMzeDdxNUpCWGs1OWswLXNPOG9DWTlEVFBCcnFhbVdETWczNXQ1OGFZZVhNNjh5dkF4UWJnNHhoQlBKMk9hc1VoOVBQa1RZVDhtMjlxV1Y3dVRsSGdrWUJzVWZ2Q1VmTkNUR2lfb2k1aUhLWi04WlFWWjZPZ0ZpcVdZcm5F?oc=5",
+        "date": "12/30 20:08"
       }
     ],
     "VRT": [
+      {
+        "type": "neutral",
+        "title": "VRT Jan 2027 250.000 call (VRT270108C00250000) stock price, news, quote and history",
+        "publisher": "Yahoo Finance UK",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xZ0dIWGJId2dQa2pJNklrWlhkV0U2Tk5UeUd1bkZCVzltVkwxaFNzbzI5aFZiQmduUklMNjl0Smk3UFp5M2hjUG9ZbDVtS2lzcGczMWFsSFF5ZkNMSUpLSTNYSmQ?oc=5",
+        "date": "12/31 06:08"
+      },
       {
         "type": "neutral",
         "title": "Vertiv: Bet On Data Center Power And Cooling In 2027 (NYSE:VRT)",
@@ -1083,13 +1094,6 @@
         "publisher": "Trefis",
         "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaWVvUFRoRnZ3dlhiMlI1U0J4UjdUTHgxVFFjalBRZk9fTTZUTGg4LXRncUFnLTN6YS1TV2VIZXdZNEg4UmkwSmZmR24xODdXUWh3MDFUM1NKeWFtRmRJVDVkZVdqWHhvUm9ZMG1TaWxxTTNKMng2aTFGVUp6ZzNkVkluMzZHMzlnV3dYeUM1MG04emotLUhhcnN3TGw2QWgxeEZEcmJmTQ?oc=5",
         "date": "12/30 19:02"
-      },
-      {
-        "type": "neutral",
-        "title": "Vertiv Holdings Co (VRT) Could Be 58% Undervalued On Its AI Data Center Narrative",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ3F5RFdhaEV5NWpIUC1BSm56ekRoMWotcktZVWdJZmRjMnpRZjJQNUx5dmZxcW12Qk51d2thTDNUeUNsb3BDXy1INEQtNGo3ZlMzSFhMSVRqdDJLTVh0aGhLcEpVRkJpTTk2bTVaTnpPSFJpbmFRcWhxNXBocks1bG5TRTAyZUVzRFhmZjV2RjUzLUgwODNv?oc=5",
-        "date": "12/30 06:07"
       },
       {
         "type": "negative",
