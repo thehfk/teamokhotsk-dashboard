@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:34:56.964406+00:00",
+  "updatedAt": "2027-01-02T02:12:30.735673+00:00",
   "market": {
     "cards": [
       {
@@ -29,8 +29,8 @@
       },
       {
         "name": "원달러환율",
-        "value": 1326.8,
-        "change": -0.51
+        "value": 1333.61,
+        "change": 0.23
       },
       {
         "name": "KOSPI",
@@ -607,7 +607,6 @@
           {
             "name": "원달러환율",
             "data": [
-              1356.84,
               1360.59,
               1342.56,
               1343.75,
@@ -671,8 +670,7 @@
               1333.25,
               1337.14,
               1330.55,
-              1333.61,
-              1326.8
+              1333.61
             ]
           }
         ]
@@ -888,20 +886,36 @@
   "rsi": {
     "ANT": 65.2,
     "AVGO": 75.0,
+    "BAC": 59.6,
     "BE": 66.4,
     "GOOGL": 58.8,
     "LLY": 33.6,
     "QCOM": 56.0,
+    "SPCX": 70.0,
     "VRT": 54.3
   },
   "news": {
     "ANT": [
       {
         "type": "neutral",
-        "title": "Anthropic (ANT) Stock May Trade At A Discount After Privacy Breach",
+        "title": "Buying Anthropic Now Is A Bet On 2026",
         "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNURWRXpoZ2NYamZ4eVhycXdEYXRyaVdIRndzS2hBYW9IaWlOM3VnX3R6SVdrNGdWNUhKQlRkZGVjUXhPcDVPakVrVW0wQ09HOVdrbWhubXVUNWNyWDVwYWl3VjVSQUNTWDFQbTlFWXQzMlFHZW9PRDZRdjdHVGRQRTMtNk9yclY2NGZjWnhMLTZoRXBlMWRlcUZR?oc=5",
-        "date": "01/02 05:07"
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOamRtRXUyaDJ3X29hc21pZ190RDBZb3hfdTR4T0dLa0hiZDc3eUtBQzlkYW9WLUR1N2lQSmpweFNzVlo0Q3VfbER2RGgyY1U0dEZRcnhzUkEzYTg5LUhYMWlZemZFV2FycXpXSzJ5MDNsMnZqSHkzVTQ5QkFwOFEwUFJaMkhBRlhjTlRJUW42OTVJNXhBYWxtMDhB?oc=5",
+        "date": "12/31 22:20"
+      },
+      {
+        "type": "negative",
+        "title": "Here's Why I Am Downgrading Anthropic After Its 90% Run (ANT)",
+        "publisher": "Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUlVtT0JFYTlLWC1ZRTk4R0FxTHhTemdSNC1NLXZIeXF3Q0J1Z2dObHRuekpmaWlTa3ZfVENLWVA2QzZDT29FWTh0REFtNTNYWVBJenVBcjJBWjRvVWFQb0RNSFpQQlFZQzNvWGN3bmxHbkQ5UldyenMwTlo5WFVKd19ySWMyNktwSkNudFBRRjk4STlwYkZnaHczdURTd0ZNeHVBWg?oc=5",
+        "date": "12/31 18:29"
+      },
+      {
+        "type": "neutral",
+        "title": "Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario",
+        "publisher": "The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcmgtWTQ3MXRaVERZNURkS3RkODNxWDR6MmlhVWZrSzc2TmxPRHBndlpESjFSMmJ1ZllJaXpDcmNlSmpnYjVrVThYMktOSTcyNktSOHdwY2l2WmZOeDJnamhSM3NDNm16WW9ZREpHczFXSUVuRGZfS3JXeG9Fdm85cWtLaTlPVFNjNENqYk5kaUUyRnVXdDNod3Y1MTh1U2I0VERCWjh2TmdFQ2ZucEZsdnhhdUJQODU5YjFyVENuM1F2RUEzVFFjR0xMNmxTWEpZd1dxU252dC1QaEpFRldCcnNQeGV0dkpLRF9ITmFWOFc4MkJxXzZB?oc=5",
+        "date": "12/31 05:00"
       },
       {
         "type": "negative",
@@ -909,20 +923,6 @@
         "publisher": "TipRanks",
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONml4bG9ydjh2Sm1qV0ZwZHdhSS1TOEszOVhmVmk4UjdUR0doeF84enVOLWRwZ0llSWhuZ0pOMU5wMXQzZFF3LXk4VnBWbURCV3hKODlqbU45aXUyQUgzRnVpQ3EzS2VBSG5QT1U5YS1oVjNJVUxHekItMFVwX2hpa2NWSTJlZTdKQnAzTzVTUE4wWTFRNGI4YUxhSmUzN1prV2RyRmdOdjRtNDg?oc=5",
         "date": "01/01 19:41"
-      },
-      {
-        "type": "neutral",
-        "title": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVAwVklhZm1yN3c2cmRBbEE2d1ZYOXFTSXdRSVN4Yy1KemsySExoeUpWMkpIV3ZEOWtTbnNJX1hYdF9kQlduVV8xNENrMjBHM2lGUzJNQzNJTFlIQXBYLU5TMm9YbXpVTTJnTHYtZ0hoemVpaTZTQk9FZjItMzJrX3k5SzhKQUlUdDFjam1Ja25TaE9uWjdERFBHYjhMaWlwYW12eU1NUXlUeHNYYVVvSXducDdlTHdqZnFfMHpMdTNnZ2VUa2VLbFdtT1BVRVpsU1BTSVd3?oc=5",
-        "date": "01/01 00:51"
-      },
-      {
-        "type": "positive",
-        "title": "Cathie Wood's ARK Owns About 1.6 Million Anthropic Shares. Today the Stock Is Falling 7%, Cutting Into Its 34% One-Month Rally",
-        "publisher": "24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUGFzdlZsU0YyYk80bzViRXdaazJISzNSd2o1STZWRWl1ekJoMmFMZE9iVEJYcjlXOXVjMEE1U3hQcHR6ZjRWbDkzT0o1bmJtN3p2dkVxMnVCOHZ6MFdiUjU1a1lLQXhDenVrLTJ6WWpnRGpOUHkzV3Y1Tk9JaTFBX2E5TkFqbTlUZkMtYTRISWtUWmRESXg4MTZGcm5zM0o5WlpjTGQ3cjgtVlNoZmpkczA2alFMdzdEaFFFbDFVU3c1WFhGTTN0aFU1SXhXTjlhVGdXU3NtNFZBaERVYm9POE5kX3NOdE1PR25adjduM1pybnBTRl83OQ?oc=5",
-        "date": "01/01 02:54"
       }
     ],
     "AVGO": [
@@ -953,6 +953,36 @@
         "publisher": "TipRanks",
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN0tHT2t2elh5TGxsNnNLTFlqX0s1SzgySmxGOGZOUnl2VmZnWFRLWXUzelhkdU1nTEprWVFRaEhUMm1kUkt6Y2J3UlFDa0gtYVdpd2tVQ2hSSXVNdlFJUExsN09sTFllVklzdVc1R3ZqRHJXWUdiV2Nqc3JmYzR6M2RHWV95OGpRQWRuOEZlZG5oT2Z4cjdTb2N4T0xmV0puWEE?oc=5",
         "date": "01/01 03:25"
+      }
+    ],
+    "BAC": [
+      {
+        "type": "neutral",
+        "title": "Bank of America Corporation (BAC) Stock Price and Data",
+        "publisher": "Business Insider",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLTmVKRDFjLW9Gdk9WSmpiU1hDUGplSFVRR0lPME9GbHNwMEpQdHVUTEZHTk5ULUo2UURxYVpYbG5WLVFMOVdEd2xVX09aSHI3bHNVWGRHMHY4WEJpVU03QnJEWkR0SWc?oc=5",
+        "date": "01/01 10:14"
+      },
+      {
+        "type": "negative",
+        "title": "Bank of America (BAC) Stock Still Looks Reasonable Following Its 43% Run",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR05YYmpMcEZOZzNCYllNNWlLaTRxbVQxdE1zVERjWFljMjBaTVlSMmpRd3hlMGNNSlYtRVNHVVZUTV9CaHJIQU1qV3hOQWdQOVFsSkE4MDZQMFU1TVNQcGpBdEs3ZGxvVkZvMkdnTDhnOGNIM3VtdW9ieURGT2ZHZTU0aW8yd0lNWEdHVDVidEJ6TzQ2QzhGeQ?oc=5",
+        "date": "12/11 17:00"
+      },
+      {
+        "type": "neutral",
+        "title": "Total interest expense (banks) of Bac A Commercial Joint Stock Bank – HOSE:BAB",
+        "publisher": "TradingView",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRlVmWWRlOTRIczdQYkRqaWlvU25CVlNrWHE1OHFqVGF4UmNfZURGaG40VUl1dDVwMmpfckJpa3N3RzczNGZfc0FpZl81bXcwM3VKbDBaWG5NMXJjRk9jRmdwYkh4SFBCT0FxdXg5VVlja0Q5N1l3NGt1RVlyTkFfc0psUzRlaGE3bmxzRVEyQWNuVnh5?oc=5",
+        "date": "01/01 18:14"
+      },
+      {
+        "type": "neutral",
+        "title": "JPM vs. BAC: Which Banking Giant is Likely to Outperform in 2027?",
+        "publisher": "Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVlBIdjNZSDQzUk0tMm85SkhFR3FDX2V4QW9FVzFIVXJzV1RuUzM4RkxldUFnTDA2TVFVU3VldE90Z1ltUDIwT1Z3OXUxSVN5cVk0VEhPLWdvN0VuVUhxakg3eHREREprVFNrRjRBMVRnQUhXT0lyZzR0Rjh4V1J6aF9yMjdEUWpoWUU2dW5n?oc=5",
+        "date": "12/31 21:47"
       }
     ],
     "BE": [
@@ -988,10 +1018,10 @@
     "GOOGL": [
       {
         "type": "neutral",
-        "title": "Alphabet Stock Price Prediction: What Could GOOGL Be Worth by 2030?",
+        "title": "Alphabet (GOOGL) Stock May Be 43% Undervalued After Gemini Cyberattack",
         "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3Y1MWhzZXF0Vnh3QVlwaGllRmQ1b0VpT1ZkRkxKM2VGa0hoWjdtMFJTUUJBLWs3VGFPbDdBSGZLbDZFTVJRUTkyRTJKaFB1bi1OUVdDODRnSmtfMkJ1ZEtYLXlXMzY3V1BDVmRNZngyYVRMODJHZ25mOXZ0REJZUl9LdEFWMUlrMzJYX05HM0UxSE5fSC1zaHFnQUllMWJaLV84eQ?oc=5",
-        "date": "12/30 00:45"
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeXN2ZjR0MzdxejJtNE1JR1NScHNVaDZaYTVIWkNFT0VsRVptaFNVdFgyUGo2UzJTMEQxVERoVzdac09aQmtJdUVGZTM0dDlhbmpLaEFEWVdqUjdIOTVMVVFabWEwdmw5NV9QSTlMcjlONUhqdGV4ZmVSalVWY1lHNFYzQmU2Y0hYQ2Z3MF84MGFZSzFZQkpz?oc=5",
+        "date": "12/31 23:10"
       },
       {
         "type": "neutral",
@@ -1001,18 +1031,18 @@
         "date": "12/30 05:43"
       },
       {
-        "type": "neutral",
-        "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock.",
-        "publisher": "The Motley Fool",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRzc2VThMbk5YYmFPVi0wcmR2eUlxZENiejRXV09mYWtfYXZxMnB4WEpoRFpSeWhVeDRhdzhteU5FQ0ZiRlRtUUpaQjl4WUR0a3dROFdxbDl5S19nWmUzYWZvM2FpLWl2ZWZBUXBkNU1OdHRCVldiMVBtWGFCbGlWVzlndE1jVUtaNkRCUVpwckl1RUdJeXI1RExEX0E0QnhVQ0VrTWcyZWpvbFh1SDcyWG9YWDlaVnRKbjRZd2wySHRtUFR0bUZpc1pvMkxQd0tzREg4Wg?oc=5",
-        "date": "01/02 01:15"
-      },
-      {
         "type": "negative",
         "title": "Google Stock At $282: What If Search Keeps Slowing?",
         "publisher": "Trefis",
         "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeHFWc184VlpnNVhyd0ZiN3JqenhXNy1USjNyclk5STdscTR6VzFhMzZtMU5PUGYyOVc3QUNoQnl5NGUwR3p5YjRhdmJOS3VhWlVjS0xROEItblJWbG9xVkRiV09rSGJFeWVISWhoZm9ZUG4tb1NMMXpKQ005eTJnSFlMTmpvSFZ4clB5Wk9jMzdSeV9Iam41NXpjTWNFMFhRbHlwRTJwZXlINUtqbDhB?oc=5",
         "date": "12/31 16:53"
+      },
+      {
+        "type": "neutral",
+        "title": "Google Says Attacker Stole Code From Two Gemini AI Models In Christmas Cyberattack",
+        "publisher": "Investor's Business Daily",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSVhOcVVxSlBndTFCSjBCSE01bjNMTzJ4MDNMdDdxcUpRR0pxcFpiWl9KRGdlcDlzaDREYzNrZFJHaENLQTdIa2I5MlpMeE90RmN1NW1ZUms4U2dnVWV3WGdoT2N6OF90N3NGUS1JZDktdVJXUWNaVnI4RXR6WVhuU1BFaEZoMmIxbjFYMDgyQQ?oc=5",
+        "date": "12/30 01:37"
       }
     ],
     "LLY": [
@@ -1025,17 +1055,17 @@
       },
       {
         "type": "neutral",
-        "title": "Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000",
-        "publisher": "24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQkc0SEU5TndWZ3NScXNYRkJLVUlqYy1UQjNIM3FfU3JNUktfTkYtZUxpc3FCMnhKY2RDa2Myd1NHVzFmUXBMWjJyMzdSdFFpWGFEYmpxeUtyOXRsR29NN1VNX2FZcERvZkJ6bmpONFN5WnFzbDl4Q08ybG5oT0E2ZnBtMlJ0bkxQVVNHSFZ2NEdKZ2c1NGpuSWVwSngxX3UtQlBTcEVnVUt0NndCNnJ2dEgxY3h1LW1vNllNWUR3?oc=5",
-        "date": "01/02 02:01"
-      },
-      {
-        "type": "neutral",
         "title": "Is Now The Right Time For Eli Lilly Stock?",
         "publisher": "Trefis",
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbjZZOEZsUkdVeGxlZGNSVWNtZWFqWHhrQ2t3Y1N3eXBEVlNGdUpBd3FRMUpvWDZidFRZQ0hET3NiU3FVbVpsdXlpZ0Z5eF9lSUhzbUJrQnBQQUxTeUxiYkhlTzNCMFhHbnBPRGhCR1U4R3FjTlh1QnVwbGVSaTRYWDJtZnhDV2lfeXlvWlA0Vkg4Z1d4bDZSeVR3cG9VeXJlcndF?oc=5",
         "date": "12/31 22:15"
+      },
+      {
+        "type": "neutral",
+        "title": "Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000",
+        "publisher": "24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQkc0SEU5TndWZ3NScXNYRkJLVUlqYy1UQjNIM3FfU3JNUktfTkYtZUxpc3FCMnhKY2RDa2Myd1NHVzFmUXBMWjJyMzdSdFFpWGFEYmpxeUtyOXRsR29NN1VNX2FZcERvZkJ6bmpONFN5WnFzbDl4Q08ybG5oT0E2ZnBtMlJ0bkxQVVNHSFZ2NEdKZ2c1NGpuSWVwSngxX3UtQlBTcEVnVUt0NndCNnJ2dEgxY3h1LW1vNllNWUR3?oc=5",
+        "date": "01/02 02:01"
       },
       {
         "type": "neutral",
@@ -1075,20 +1105,50 @@
         "date": "12/29 21:15"
       }
     ],
+    "SPCX": [
+      {
+        "type": "neutral",
+        "title": "SPCX Stock Forecast – SpaceX Plans to Bring Starlink Tech to the Moon with 605 Satellites",
+        "publisher": "TipRanks",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZkFua0pobjNoRExMS1pxQ2VYM2YtQzVtZHZsV2ZlYzlKMUJ4WlBseEkwTWRPSW5pbklDbGpUS0xvbXZFb0w2V3lpQWdyN2RvY3BOTXRfRm5lNG14VDgtOFBJcUEyZmQwX1hMYnRPcDZYTllvX1lSSVJtLVdVNEFaQ2VocHpEN1NYZU9rSnZQQUxPQWg5VmJoX3ZZdDFNM1dwUXJqekI2bFNqMFkySTI5dXc0b05Sc3Zu?oc=5",
+        "date": "12/30 04:03"
+      },
+      {
+        "type": "neutral",
+        "title": "If Starship Launches Every 5 Days Like Morgan Stanley Predicts, Here's What a $10,000 Investment in SpaceX Could Be Worth by 2030",
+        "publisher": "The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNT1dfb0NGY1VIV2I2djF0V2J1U0pOcVRKZWFHc3R6Z1NvRnFqUXpVZnUtRi1iX1A4ZW9GRmFsdnc0dTZvUlVNbU5aendmdmktZTQ5VEhLd1BRX1pjOFp6dlZzSFQ0RnVWSFBlR1pmV3lCZlFlNC1VZ09wMFA3RW9wci02TndQMFJuZFRPX1RwQ216QjhnRWVaY19VbGdEN0h6OFpfS01KQ0lVRUJwUjh2cnQ1WHI1QVhMNnRIb0pqaEFPNUVpOVhmemF3bzNSUVY1VUVJTnB2MXFEY0czT3V5RllTQ1V4cGkwdzhqaVRaOEJmUzZwcXh4aGlkbEw?oc=5",
+        "date": "01/01 04:00"
+      },
+      {
+        "type": "negative",
+        "title": "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT– GEV, PANW, PEP Draw Downgrades",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWE1YUGVjWmwxRTNEMC1IYU9WRmpZWDFDZDhfU2JrbzdGR2RETEVWYXFwRkdyTkNna0VhSTRCX0hVWFZGOU9iT1lqVHdnVUxudzZyOHdhRXZ3OVNfaEdlZERGQUM0eU56cXFtWUU0MGJ3bVFZX25hWEs3NGlhV1BySmdzZV9lMEdYZ3RVV0tJY21mSXZlWGhQLXVDNA?oc=5",
+        "date": "12/31 17:02"
+      },
+      {
+        "type": "neutral",
+        "title": "Elon Musk Is Giving 2 Free SpaceX Shares to Millions of Kids. Here’s How Much It Dilutes SPCX Shareholders.",
+        "publisher": "Barchart.com",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZWdlMTFpNTZMQjhBUUpUalliM2Fka05DbmlVaGFfZFZncGFfUjNYNU0yWWp2azJ1SmNiR0VSRzFhOTZOWkVzaEpDS1p6bHBZRjZZakw1U3lNbDFLQjVZTlBCQldCZGl0NmpqT0xDRE5wZDA4Q0JlaUdZSld5UFI2YWVSajNjMUROYS1sd3hOSC1NY1ppN2UtMzJ2TUtfZDczWklmVVhKd09IVmpBU0xvQ0d0RDlfczRfd3JEOTRYdzZjeXo2NHREUU9zNDNlR1loWVM3UXBURERfZ1pfY2I0YnV3?oc=5",
+        "date": "12/31 03:55"
+      }
+    ],
     "VRT": [
+      {
+        "type": "neutral",
+        "title": "VERTIV HOL.CL A DL-,0001 (VRT-USD.SW) Stock Forum & Discussion - Yahoo Finance",
+        "publisher": "Yahoo! Finance Canada",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vbURYeWpvMUV0Y3A4LUpmMXFZX2EtTG9tSGIyUVlXS1dLMnEtNzBzdEpCV20xMHlHUU0wVUI0THp2S0kxaDcxSjh3cF81SEdyR0ZIWTdQeUU2b1pMb0lvVlpDOVJtVlE?oc=5",
+        "date": "01/01 21:43"
+      },
       {
         "type": "neutral",
         "title": "Why Is VRT Stock Rising Today?",
         "publisher": "Stocktwits",
         "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbFphWGlFZDdRQTc2NEVUSFJnS0tpOWc3MkJQd2NVdEZwZ0dzUFBTeHpBRWVRckNDbGFHeElNTkZ6S2RmNUdLR05ha01Ib21fREM2RXY1VUx5d0U2YUQwejItbGxNdGUtOEVxOFJUVFBLRGtsM0psQXk1ZUdIWVpCME42WGk4Q1dDZjNwcUlTTFNQU3pfS1p0cGI3N2FHYlNwbHZfUVBuTmZwTFdleTY0aHkzVHM0ZDVCdU5jQVJZZjVWN1pGVHVZR3ZjTVllcG5RS0hoVHVHQmFuLVhmcTdjMjZ1LU5XUWVyeVBqTmNNQi1oTUhpZmpIX1AydTJFazY0VkE?oc=5",
         "date": "01/01 09:52"
-      },
-      {
-        "type": "neutral",
-        "title": "Vertiv Holdings Co (VRT) Could Be 58% Undervalued On Its AI Data Center Narrative",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ3F5RFdhaEV5NWpIUC1BSm56ekRoMWotcktZVWdJZmRjMnpRZjJQNUx5dmZxcW12Qk51d2thTDNUeUNsb3BDXy1INEQtNGo3ZlMzSFhMSVRqdDJLTVh0aGhLcEpVRkJpTTk2bTVaTnpPSFJpbmFRcWhxNXBocks1bG5TRTAyZUVzRFhmZjV2RjUzLUgwODNv?oc=5",
-        "date": "12/30 06:07"
       },
       {
         "type": "negative",
